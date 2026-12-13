@@ -1,0 +1,42 @@
+name: Daily Proxy Update
+
+on:
+  schedule:
+    - cron: "0 13 * * *"   # 13:00 UTC = 20:00 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-proxy
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect & check proxies
+        run: python -m proxy_tracker
+        env:
+          PYTHONPATH: src
+
+      - name: Commit & push
+        run: |
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git add data/proxies.json data/proxies
+          git diff --cached --quiet || git commit -m "chore: update proxies $(date -u +%F)"
+          git pull --rebase
+          git push
