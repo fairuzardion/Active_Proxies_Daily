@@ -2,8 +2,6 @@
 
 ![Daily Proxy Update](https://github.com/fairuzardion/Active_Proxies_Daily/actions/workflows/daily-proxy.yml/badge.svg)
 
-A list of **active** public proxies, updated automatically every day at **20:00 WIB (13:00 UTC)** via GitHub Actions.
-
 On each run, the workflow collects proxies from several public sources, tests them one by one, and keeps only the ones that actually work, sorted from fastest to slowest.
 
 ## Download lists
