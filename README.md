@@ -61,17 +61,6 @@ curl -s https://raw.githubusercontent.com/fairuzardion/Active_Proxies_Daily/main
 └── requirements.txt
 ```
 
-## Run it yourself
-
-```bash
-pip install -r requirements.txt
-PYTHONPATH=src python -m proxy_tracker
-```
-
-Settings live in `src/proxy_tracker/config.py` (`SOURCES`, `CHECK_TIMEOUT`, `MAX_WORKERS`, `MAX_CANDIDATES`, `TEST_URL`).
-
-The run time is set by the `cron` expression in the workflow (UTC; WIB = UTC+7, so `0 13 * * *` = 20:00 WIB).
-
 ## Notes
 
 - These are free proxies from public sources: **unstable and untrusted**. Do not use them for logins, payments, or any sensitive data.
