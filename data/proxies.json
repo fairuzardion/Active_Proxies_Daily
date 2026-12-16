@@ -1,2327 +1,2552 @@
 {
-  "last_updated": "2026-12-16T01:25:35.943635+00:00",
-  "tested": 7071,
-  "alive": 463,
+  "last_updated": "2026-12-16T06:22:08.097384+00:00",
+  "tested": 7153,
+  "alive": 508,
   "by_protocol": {
-    "http": 261,
-    "socks4": 127,
-    "socks5": 75
+    "http": 245,
+    "socks4": 167,
+    "socks5": 96
   },
   "proxies": [
     {
-      "protocol": "http",
-      "address": "20.98.234.24:8080",
-      "latency_ms": 148
+      "protocol": "socks5",
+      "address": "20.83.154.79:7070",
+      "latency_ms": 50
     },
     {
       "protocol": "socks5",
       "address": "198.199.86.11:1080",
-      "latency_ms": 159
+      "latency_ms": 56
     },
     {
       "protocol": "socks5",
       "address": "209.97.150.167:1080",
-      "latency_ms": 161
+      "latency_ms": 64
+    },
+    {
+      "protocol": "socks5",
+      "address": "159.89.177.19:1080",
+      "latency_ms": 106
     },
     {
       "protocol": "http",
       "address": "209.97.150.167:3128",
-      "latency_ms": 175
+      "latency_ms": 121
     },
     {
       "protocol": "http",
-      "address": "198.199.86.11:3128",
-      "latency_ms": 209
+      "address": "20.98.234.24:8080",
+      "latency_ms": 123
     },
     {
       "protocol": "socks5",
       "address": "159.203.61.169:1080",
-      "latency_ms": 233
+      "latency_ms": 151
+    },
+    {
+      "protocol": "http",
+      "address": "198.199.86.11:3128",
+      "latency_ms": 160
     },
     {
       "protocol": "http",
       "address": "159.203.61.169:3128",
-      "latency_ms": 275
+      "latency_ms": 199
+    },
+    {
+      "protocol": "socks4",
+      "address": "96.36.50.99:39593",
+      "latency_ms": 207
     },
     {
       "protocol": "socks5",
       "address": "8.40.19.133:1080",
-      "latency_ms": 276
-    },
-    {
-      "protocol": "http",
-      "address": "34.43.46.91:80",
-      "latency_ms": 351
-    },
-    {
-      "protocol": "http",
-      "address": "138.68.60.8:3128",
-      "latency_ms": 392
-    },
-    {
-      "protocol": "socks5",
-      "address": "103.88.234.239:40011",
-      "latency_ms": 429
+      "latency_ms": 247
     },
     {
       "protocol": "socks5",
       "address": "45.61.188.134:44499",
-      "latency_ms": 511
+      "latency_ms": 248
     },
     {
-      "protocol": "http",
-      "address": "34.43.46.91:443",
-      "latency_ms": 540
-    },
-    {
-      "protocol": "socks5",
-      "address": "172.87.239.8:1080",
-      "latency_ms": 540
-    },
-    {
-      "protocol": "socks4",
-      "address": "186.47.213.158:5678",
-      "latency_ms": 551
-    },
-    {
-      "protocol": "socks5",
-      "address": "145.220.227.24:8080",
-      "latency_ms": 593
-    },
-    {
-      "protocol": "socks4",
-      "address": "176.62.226.36:1080",
-      "latency_ms": 603
-    },
-    {
-      "protocol": "http",
-      "address": "145.220.227.24:8080",
-      "latency_ms": 632
-    },
-    {
-      "protocol": "socks4",
-      "address": "31.43.33.56:4153",
-      "latency_ms": 701
-    },
-    {
-      "protocol": "socks4",
-      "address": "95.178.108.189:5678",
-      "latency_ms": 701
-    },
-    {
-      "protocol": "socks5",
-      "address": "176.9.107.170:1081",
-      "latency_ms": 708
-    },
-    {
-      "protocol": "http",
-      "address": "134.209.29.120:3128",
-      "latency_ms": 710
-    },
-    {
-      "protocol": "http",
-      "address": "161.35.70.249:80",
-      "latency_ms": 744
-    },
-    {
-      "protocol": "socks5",
-      "address": "194.182.187.78:1080",
-      "latency_ms": 745
-    },
-    {
-      "protocol": "socks4",
-      "address": "200.16.211.68:4153",
-      "latency_ms": 751
-    },
-    {
-      "protocol": "http",
-      "address": "104.36.232.109:8080",
-      "latency_ms": 769
-    },
-    {
-      "protocol": "http",
-      "address": "176.111.37.5:39811",
-      "latency_ms": 788
-    },
-    {
-      "protocol": "socks4",
-      "address": "179.108.153.128:4145",
-      "latency_ms": 801
-    },
-    {
-      "protocol": "http",
-      "address": "109.236.45.95:8989",
-      "latency_ms": 873
-    },
-    {
-      "protocol": "socks4",
-      "address": "212.41.0.183:21080",
-      "latency_ms": 925
-    },
-    {
-      "protocol": "http",
-      "address": "139.162.78.109:80",
-      "latency_ms": 989
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.123.226.134:51951",
-      "latency_ms": 993
-    },
-    {
-      "protocol": "socks5",
-      "address": "102.38.29.36:1080",
-      "latency_ms": 1004
-    },
-    {
-      "protocol": "socks4",
-      "address": "172.81.111.156:10001",
-      "latency_ms": 1024
-    },
-    {
-      "protocol": "http",
-      "address": "109.224.242.151:8080",
-      "latency_ms": 1038
-    },
-    {
-      "protocol": "socks4",
-      "address": "92.255.190.64:4153",
-      "latency_ms": 1158
-    },
-    {
-      "protocol": "socks4",
-      "address": "109.248.131.121:1080",
-      "latency_ms": 1174
-    },
-    {
-      "protocol": "socks5",
-      "address": "46.232.249.209:40001",
-      "latency_ms": 1184
-    },
-    {
-      "protocol": "socks4",
-      "address": "182.93.75.162:1080",
-      "latency_ms": 1202
-    },
-    {
-      "protocol": "socks5",
-      "address": "172.81.111.156:10001",
-      "latency_ms": 1213
-    },
-    {
-      "protocol": "socks4",
-      "address": "119.40.98.29:8069",
-      "latency_ms": 1219
-    },
-    {
-      "protocol": "socks4",
-      "address": "77.232.155.2:1080",
-      "latency_ms": 1221
-    },
-    {
-      "protocol": "socks5",
-      "address": "123.58.219.171:10808",
-      "latency_ms": 1228
-    },
-    {
-      "protocol": "socks4",
-      "address": "36.64.40.173:5678",
-      "latency_ms": 1248
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.224.48.41:31433",
-      "latency_ms": 1254
-    },
-    {
-      "protocol": "socks5",
-      "address": "139.59.1.14:1080",
-      "latency_ms": 1254
-    },
-    {
-      "protocol": "socks4",
-      "address": "197.157.195.154:1080",
-      "latency_ms": 1275
-    },
-    {
-      "protocol": "http",
-      "address": "43.161.236.252:8888",
-      "latency_ms": 1295
-    },
-    {
-      "protocol": "http",
-      "address": "139.59.1.14:3128",
-      "latency_ms": 1296
-    },
-    {
-      "protocol": "socks4",
-      "address": "14.241.242.177:1080",
-      "latency_ms": 1296
-    },
-    {
-      "protocol": "socks4",
-      "address": "49.0.26.109:1080",
-      "latency_ms": 1313
-    },
-    {
-      "protocol": "http",
-      "address": "45.194.41.43:8080",
-      "latency_ms": 1315
-    },
-    {
-      "protocol": "socks4",
-      "address": "1.179.172.45:31225",
-      "latency_ms": 1317
-    },
-    {
-      "protocol": "socks4",
-      "address": "212.112.98.248:1080",
-      "latency_ms": 1323
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.173.139.214:8080",
-      "latency_ms": 1351
-    },
-    {
-      "protocol": "socks5",
-      "address": "45.207.219.34:1080",
-      "latency_ms": 1365
-    },
-    {
-      "protocol": "http",
-      "address": "128.199.202.122:8080",
-      "latency_ms": 1385
-    },
-    {
-      "protocol": "socks5",
-      "address": "66.231.128.103:1080",
-      "latency_ms": 1388
-    },
-    {
-      "protocol": "http",
-      "address": "20.235.56.94:8080",
-      "latency_ms": 1393
-    },
-    {
-      "protocol": "http",
-      "address": "43.156.237.221:80",
-      "latency_ms": 1393
-    },
-    {
-      "protocol": "socks5",
-      "address": "79.98.32.62:1080",
-      "latency_ms": 1421
-    },
-    {
-      "protocol": "http",
-      "address": "109.224.242.98:8080",
-      "latency_ms": 1422
-    },
-    {
-      "protocol": "socks4",
-      "address": "175.100.37.171:1080",
-      "latency_ms": 1428
-    },
-    {
-      "protocol": "http",
-      "address": "45.194.90.225:8080",
-      "latency_ms": 1430
-    },
-    {
-      "protocol": "http",
-      "address": "103.48.71.54:82",
-      "latency_ms": 1438
-    },
-    {
-      "protocol": "http",
-      "address": "45.194.2.70:8080",
-      "latency_ms": 1438
-    },
-    {
-      "protocol": "http",
-      "address": "203.86.122.227:3128",
-      "latency_ms": 1439
-    },
-    {
-      "protocol": "http",
-      "address": "45.194.2.104:8080",
-      "latency_ms": 1443
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.157.116.179:10810",
-      "latency_ms": 1453
-    },
-    {
-      "protocol": "http",
-      "address": "173.212.207.102:1214",
-      "latency_ms": 1464
-    },
-    {
-      "protocol": "socks5",
-      "address": "79.98.32.17:1080",
-      "latency_ms": 1483
-    },
-    {
-      "protocol": "http",
-      "address": "110.76.147.26:1111",
-      "latency_ms": 1488
-    },
-    {
-      "protocol": "socks4",
-      "address": "36.88.242.103:1080",
-      "latency_ms": 1490
-    },
-    {
-      "protocol": "socks4",
-      "address": "101.255.87.2:1080",
-      "latency_ms": 1532
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.102.141.40:4145",
-      "latency_ms": 1540
-    },
-    {
-      "protocol": "socks5",
-      "address": "70.190.151.206:1080",
-      "latency_ms": 1540
-    },
-    {
-      "protocol": "http",
-      "address": "113.53.29.48:8080",
-      "latency_ms": 1572
-    },
-    {
-      "protocol": "http",
-      "address": "43.251.205.146:8080",
-      "latency_ms": 1617
-    },
-    {
-      "protocol": "socks4",
-      "address": "160.22.197.70:1080",
-      "latency_ms": 1623
-    },
-    {
-      "protocol": "socks4",
-      "address": "45.71.115.17:1080",
-      "latency_ms": 1627
-    },
-    {
-      "protocol": "http",
-      "address": "103.66.12.225:8080",
-      "latency_ms": 1629
-    },
-    {
-      "protocol": "http",
-      "address": "158.180.35.21:8888",
-      "latency_ms": 1687
-    },
-    {
-      "protocol": "socks5",
-      "address": "189.237.5.88:1080",
-      "latency_ms": 1706
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.26.209.206:1080",
-      "latency_ms": 1711
-    },
-    {
-      "protocol": "socks4",
-      "address": "81.7.112.174:4145",
-      "latency_ms": 1719
-    },
-    {
-      "protocol": "http",
-      "address": "115.73.38.192:8080",
-      "latency_ms": 1739
-    },
-    {
-      "protocol": "socks4",
-      "address": "83.220.46.106:4145",
-      "latency_ms": 1745
-    },
-    {
-      "protocol": "socks4",
-      "address": "177.85.65.177:4153",
-      "latency_ms": 1764
-    },
-    {
-      "protocol": "socks4",
-      "address": "185.130.219.11:4153",
-      "latency_ms": 1771
-    },
-    {
-      "protocol": "http",
-      "address": "103.48.68.11:82",
-      "latency_ms": 1775
-    },
-    {
-      "protocol": "socks4",
-      "address": "179.27.86.36:4153",
-      "latency_ms": 1782
-    },
-    {
-      "protocol": "socks5",
-      "address": "46.37.59.97:1080",
-      "latency_ms": 1785
-    },
-    {
-      "protocol": "socks4",
-      "address": "92.86.92.126:42740",
-      "latency_ms": 1812
-    },
-    {
-      "protocol": "socks4",
-      "address": "27.72.122.228:51067",
-      "latency_ms": 1815
-    },
-    {
-      "protocol": "socks4",
-      "address": "37.131.165.19:59341",
-      "latency_ms": 1831
-    },
-    {
-      "protocol": "socks4",
-      "address": "200.196.63.134:4145",
-      "latency_ms": 1832
-    },
-    {
-      "protocol": "http",
-      "address": "175.100.34.177:8080",
-      "latency_ms": 1837
-    },
-    {
-      "protocol": "socks4",
-      "address": "190.109.72.33:33633",
-      "latency_ms": 1837
-    },
-    {
-      "protocol": "socks5",
-      "address": "167.99.3.26:6361",
-      "latency_ms": 1845
-    },
-    {
-      "protocol": "socks5",
-      "address": "129.205.198.122:1080",
-      "latency_ms": 1857
-    },
-    {
-      "protocol": "socks4",
-      "address": "138.186.133.161:4153",
-      "latency_ms": 1865
-    },
-    {
-      "protocol": "http",
-      "address": "103.82.246.93:6080",
-      "latency_ms": 1869
-    },
-    {
-      "protocol": "socks4",
-      "address": "202.40.179.18:4145",
-      "latency_ms": 1919
-    },
-    {
-      "protocol": "http",
-      "address": "38.7.195.136:999",
-      "latency_ms": 1930
-    },
-    {
-      "protocol": "socks4",
-      "address": "190.104.26.227:33638",
-      "latency_ms": 1933
-    },
-    {
-      "protocol": "socks5",
-      "address": "5.255.109.35:1080",
-      "latency_ms": 1941
-    },
-    {
-      "protocol": "http",
-      "address": "131.221.42.249:4040",
-      "latency_ms": 1986
-    },
-    {
-      "protocol": "socks4",
-      "address": "89.237.33.113:51549",
-      "latency_ms": 1990
-    },
-    {
-      "protocol": "http",
-      "address": "115.178.55.223:8080",
-      "latency_ms": 1994
-    },
-    {
-      "protocol": "socks4",
-      "address": "195.140.226.32:5678",
-      "latency_ms": 2000
-    },
-    {
-      "protocol": "socks4",
-      "address": "185.30.43.65:60606",
-      "latency_ms": 2007
-    },
-    {
-      "protocol": "socks4",
-      "address": "196.0.111.194:48009",
-      "latency_ms": 2061
-    },
-    {
-      "protocol": "socks5",
-      "address": "178.237.2.123:1080",
-      "latency_ms": 2068
-    },
-    {
-      "protocol": "socks5",
-      "address": "170.79.249.125:1080",
-      "latency_ms": 2102
-    },
-    {
-      "protocol": "socks4",
-      "address": "37.237.205.235:1080",
-      "latency_ms": 2110
-    },
-    {
-      "protocol": "http",
-      "address": "190.12.150.244:999",
-      "latency_ms": 2183
-    },
-    {
-      "protocol": "socks5",
-      "address": "78.129.135.118:1080",
-      "latency_ms": 2242
-    },
-    {
-      "protocol": "socks4",
-      "address": "222.165.215.117:52667",
-      "latency_ms": 2244
-    },
-    {
-      "protocol": "socks4",
-      "address": "119.235.50.78:4153",
-      "latency_ms": 2252
-    },
-    {
-      "protocol": "http",
-      "address": "185.238.238.165:58080",
-      "latency_ms": 2259
-    },
-    {
-      "protocol": "socks4",
-      "address": "110.34.8.100:1080",
-      "latency_ms": 2259
-    },
-    {
-      "protocol": "socks4",
-      "address": "124.248.164.36:1080",
-      "latency_ms": 2288
-    },
-    {
-      "protocol": "http",
-      "address": "116.80.96.103:3172",
-      "latency_ms": 2312
-    },
-    {
-      "protocol": "socks5",
-      "address": "121.169.46.116:1090",
-      "latency_ms": 2313
-    },
-    {
-      "protocol": "socks4",
-      "address": "45.190.13.12:1080",
-      "latency_ms": 2335
-    },
-    {
-      "protocol": "http",
-      "address": "129.153.97.250:9443",
-      "latency_ms": 2388
-    },
-    {
-      "protocol": "socks4",
-      "address": "183.89.217.91:4153",
-      "latency_ms": 2394
-    },
-    {
-      "protocol": "socks5",
-      "address": "187.87.196.166:1080",
-      "latency_ms": 2449
-    },
-    {
-      "protocol": "http",
-      "address": "119.17.211.204:8080",
-      "latency_ms": 2498
-    },
-    {
-      "protocol": "http",
-      "address": "2.59.43.253:22222",
-      "latency_ms": 2504
-    },
-    {
-      "protocol": "socks4",
-      "address": "189.202.204.53:1080",
-      "latency_ms": 2505
-    },
-    {
-      "protocol": "http",
-      "address": "201.71.2.41:999",
-      "latency_ms": 2515
-    },
-    {
-      "protocol": "http",
-      "address": "103.161.131.110:8080",
-      "latency_ms": 2516
-    },
-    {
-      "protocol": "http",
-      "address": "157.15.139.13:8080",
-      "latency_ms": 2527
-    },
-    {
-      "protocol": "http",
-      "address": "103.153.83.45:8080",
-      "latency_ms": 2550
-    },
-    {
-      "protocol": "http",
-      "address": "103.199.117.121:7777",
-      "latency_ms": 2587
-    },
-    {
-      "protocol": "http",
-      "address": "103.35.216.34:8080",
-      "latency_ms": 2608
-    },
-    {
-      "protocol": "socks4",
-      "address": "84.236.185.247:61710",
-      "latency_ms": 2622
-    },
-    {
-      "protocol": "socks4",
-      "address": "202.162.197.57:4145",
-      "latency_ms": 2639
-    },
-    {
-      "protocol": "http",
-      "address": "210.87.92.212:8080",
-      "latency_ms": 2645
-    },
-    {
-      "protocol": "http",
-      "address": "14.177.151.158:3128",
-      "latency_ms": 2710
-    },
-    {
-      "protocol": "socks4",
-      "address": "213.7.196.26:4153",
-      "latency_ms": 2718
-    },
-    {
-      "protocol": "socks4",
-      "address": "189.50.138.10:5678",
-      "latency_ms": 2735
-    },
-    {
-      "protocol": "socks4",
-      "address": "37.131.164.124:59341",
-      "latency_ms": 2765
-    },
-    {
-      "protocol": "socks4",
-      "address": "89.186.8.107:1080",
-      "latency_ms": 2768
-    },
-    {
-      "protocol": "socks4",
-      "address": "200.16.211.78:4153",
-      "latency_ms": 2825
-    },
-    {
-      "protocol": "socks5",
-      "address": "103.125.148.219:1080",
-      "latency_ms": 2832
-    },
-    {
-      "protocol": "http",
-      "address": "181.129.183.19:53281",
-      "latency_ms": 2839
-    },
-    {
-      "protocol": "socks5",
-      "address": "203.76.123.6:1080",
-      "latency_ms": 2934
-    },
-    {
-      "protocol": "socks4",
-      "address": "179.189.245.173:5432",
-      "latency_ms": 2966
-    },
-    {
-      "protocol": "socks5",
-      "address": "178.253.99.48:1080",
-      "latency_ms": 2975
-    },
-    {
-      "protocol": "http",
-      "address": "36.91.5.58:3128",
-      "latency_ms": 2991
-    },
-    {
-      "protocol": "socks4",
-      "address": "190.104.8.142:14888",
-      "latency_ms": 2995
-    },
-    {
-      "protocol": "http",
-      "address": "103.238.232.70:8080",
-      "latency_ms": 2997
-    },
-    {
-      "protocol": "http",
-      "address": "116.204.166.205:8080",
-      "latency_ms": 3008
-    },
-    {
-      "protocol": "http",
-      "address": "31.77.134.91:3128",
-      "latency_ms": 3037
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.97.94.22:4153",
-      "latency_ms": 3106
-    },
-    {
-      "protocol": "socks5",
-      "address": "85.209.47.37:1080",
-      "latency_ms": 3112
-    },
-    {
-      "protocol": "socks5",
-      "address": "31.128.185.98:1080",
-      "latency_ms": 3120
-    },
-    {
-      "protocol": "socks5",
-      "address": "5.133.99.199:1080",
-      "latency_ms": 3145
-    },
-    {
-      "protocol": "socks4",
-      "address": "172.245.6.238:1080",
-      "latency_ms": 3238
-    },
-    {
-      "protocol": "socks4",
-      "address": "123.253.124.28:5678",
-      "latency_ms": 3249
-    },
-    {
-      "protocol": "socks4",
-      "address": "121.139.218.165:43295",
-      "latency_ms": 3261
-    },
-    {
-      "protocol": "http",
-      "address": "116.80.96.95:3172",
-      "latency_ms": 3293
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.150.109.242:1080",
-      "latency_ms": 3300
-    },
-    {
-      "protocol": "socks4",
-      "address": "136.232.116.2:43314",
-      "latency_ms": 3305
-    },
-    {
-      "protocol": "socks4",
-      "address": "118.71.190.189:1080",
-      "latency_ms": 3331
-    },
-    {
-      "protocol": "socks4",
-      "address": "64.49.67.166:5678",
-      "latency_ms": 3339
-    },
-    {
-      "protocol": "socks5",
-      "address": "91.107.179.68:10809",
-      "latency_ms": 3356
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.167.156.98:1080",
-      "latency_ms": 3366
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.159.195.221:1080",
-      "latency_ms": 3383
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.156.15.129:12",
-      "latency_ms": 3399
-    },
-    {
-      "protocol": "http",
-      "address": "103.230.150.58:8080",
-      "latency_ms": 3422
-    },
-    {
-      "protocol": "socks5",
-      "address": "185.98.2.236:1080",
-      "latency_ms": 3431
-    },
-    {
-      "protocol": "socks4",
-      "address": "183.88.219.206:34676",
-      "latency_ms": 3461
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.180.240.43:1080",
-      "latency_ms": 3471
-    },
-    {
-      "protocol": "http",
-      "address": "201.4.69.164:8080",
-      "latency_ms": 3478
-    },
-    {
-      "protocol": "http",
-      "address": "112.198.132.107:8082",
-      "latency_ms": 3481
-    },
-    {
-      "protocol": "http",
-      "address": "116.204.166.40:8080",
-      "latency_ms": 3495
-    },
-    {
-      "protocol": "socks5",
-      "address": "183.80.198.19:1080",
-      "latency_ms": 3518
-    },
-    {
-      "protocol": "socks5",
-      "address": "195.201.246.53:1101",
-      "latency_ms": 3531
-    },
-    {
-      "protocol": "http",
-      "address": "103.244.107.150:8080",
-      "latency_ms": 3541
-    },
-    {
-      "protocol": "http",
-      "address": "217.160.249.182:3128",
-      "latency_ms": 3549
-    },
-    {
-      "protocol": "http",
-      "address": "112.202.185.195:3128",
-      "latency_ms": 3563
-    },
-    {
-      "protocol": "http",
-      "address": "115.77.59.72:8080",
-      "latency_ms": 3569
-    },
-    {
-      "protocol": "http",
-      "address": "45.250.215.8:8080",
-      "latency_ms": 3627
-    },
-    {
-      "protocol": "socks5",
-      "address": "184.183.151.89:1080",
-      "latency_ms": 3636
-    },
-    {
-      "protocol": "http",
-      "address": "103.67.46.221:8080",
-      "latency_ms": 3706
-    },
-    {
-      "protocol": "http",
-      "address": "103.229.14.82:8080",
-      "latency_ms": 3839
-    },
-    {
-      "protocol": "socks5",
-      "address": "202.62.55.95:1080",
-      "latency_ms": 3861
-    },
-    {
-      "protocol": "http",
-      "address": "195.226.213.254:8888",
-      "latency_ms": 3875
-    },
-    {
-      "protocol": "socks4",
-      "address": "205.177.85.130:39593",
-      "latency_ms": 3901
-    },
-    {
-      "protocol": "socks4",
-      "address": "46.10.198.10:4153",
-      "latency_ms": 3914
-    },
-    {
-      "protocol": "http",
-      "address": "187.172.50.220:999",
-      "latency_ms": 3915
-    },
-    {
-      "protocol": "socks5",
-      "address": "104.222.242.132:20990",
-      "latency_ms": 3921
-    },
-    {
-      "protocol": "socks4",
-      "address": "43.252.236.114:1080",
-      "latency_ms": 3972
-    },
-    {
-      "protocol": "http",
-      "address": "38.191.42.200:999",
-      "latency_ms": 3984
-    },
-    {
-      "protocol": "http",
-      "address": "177.234.217.46:999",
-      "latency_ms": 4138
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.59.200.26:4145",
-      "latency_ms": 4152
-    },
-    {
-      "protocol": "http",
-      "address": "103.9.105.177:8080",
-      "latency_ms": 4165
-    },
-    {
-      "protocol": "http",
-      "address": "36.93.42.195:8080",
-      "latency_ms": 4171
-    },
-    {
-      "protocol": "socks5",
-      "address": "94.179.153.218:1080",
-      "latency_ms": 4200
-    },
-    {
-      "protocol": "socks4",
-      "address": "211.22.151.163:60909",
-      "latency_ms": 4224
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.48.183.113:4145",
-      "latency_ms": 4275
-    },
-    {
-      "protocol": "http",
-      "address": "222.127.232.128:9999",
-      "latency_ms": 4281
-    },
-    {
-      "protocol": "http",
-      "address": "103.178.23.6:8080",
-      "latency_ms": 4311
-    },
-    {
-      "protocol": "http",
-      "address": "102.217.139.31:8180",
-      "latency_ms": 4331
-    },
-    {
-      "protocol": "http",
-      "address": "103.172.71.205:8080",
-      "latency_ms": 4331
-    },
-    {
       "protocol": "socks4",
-      "address": "212.112.106.210:1080",
-      "latency_ms": 4339
-    },
-    {
-      "protocol": "http",
-      "address": "103.55.22.52:8090",
-      "latency_ms": 4343
-    },
-    {
-      "protocol": "socks4",
-      "address": "222.165.234.147:52667",
-      "latency_ms": 4353
-    },
-    {
-      "protocol": "socks4",
-      "address": "192.232.49.144:1080",
-      "latency_ms": 4357
-    },
-    {
-      "protocol": "socks5",
-      "address": "45.94.21.125:10808",
-      "latency_ms": 4363
-    },
-    {
-      "protocol": "http",
-      "address": "161.246.52.56:3128",
-      "latency_ms": 4368
-    },
-    {
-      "protocol": "http",
-      "address": "103.116.82.141:8080",
-      "latency_ms": 4379
-    },
-    {
-      "protocol": "socks5",
-      "address": "101.99.34.33:1080",
-      "latency_ms": 4384
+      "address": "64.64.152.248:39593",
+      "latency_ms": 314
     },
     {
       "protocol": "socks4",
       "address": "172.99.187.33:4145",
-      "latency_ms": 4392
+      "latency_ms": 322
+    },
+    {
+      "protocol": "http",
+      "address": "34.43.46.91:443",
+      "latency_ms": 332
     },
     {
       "protocol": "socks4",
-      "address": "190.110.35.60:1080",
-      "latency_ms": 4417
+      "address": "189.203.181.34:1080",
+      "latency_ms": 350
     },
     {
       "protocol": "socks4",
-      "address": "103.170.196.74:4703",
-      "latency_ms": 4439
+      "address": "200.8.235.10:4145",
+      "latency_ms": 388
     },
     {
       "protocol": "http",
-      "address": "103.25.195.69:8181",
-      "latency_ms": 4444
-    },
-    {
-      "protocol": "socks4",
-      "address": "116.212.156.72:1080",
-      "latency_ms": 4444
-    },
-    {
-      "protocol": "http",
-      "address": "124.217.15.84:8080",
-      "latency_ms": 4452
-    },
-    {
-      "protocol": "http",
-      "address": "190.109.1.58:8080",
-      "latency_ms": 4457
-    },
-    {
-      "protocol": "http",
-      "address": "82.41.42.140:8181",
-      "latency_ms": 4463
+      "address": "138.68.60.8:3128",
+      "latency_ms": 471
     },
     {
       "protocol": "socks5",
-      "address": "178.253.103.168:1080",
-      "latency_ms": 4469
+      "address": "134.209.29.120:1080",
+      "latency_ms": 489
     },
     {
       "protocol": "socks4",
-      "address": "202.166.196.105:48293",
-      "latency_ms": 4471
-    },
-    {
-      "protocol": "socks4",
-      "address": "148.230.247.156:1080",
-      "latency_ms": 4496
-    },
-    {
-      "protocol": "http",
-      "address": "205.234.123.37:8080",
-      "latency_ms": 4538
-    },
-    {
-      "protocol": "socks5",
-      "address": "152.70.156.142:1080",
-      "latency_ms": 4541
-    },
-    {
-      "protocol": "http",
-      "address": "161.248.176.5:8080",
-      "latency_ms": 4552
-    },
-    {
-      "protocol": "http",
-      "address": "104.36.236.101:8080",
-      "latency_ms": 4555
-    },
-    {
-      "protocol": "socks5",
-      "address": "118.69.180.41:1080",
-      "latency_ms": 4557
-    },
-    {
-      "protocol": "http",
-      "address": "103.103.8.222:8080",
-      "latency_ms": 4588
-    },
-    {
-      "protocol": "socks5",
-      "address": "43.135.145.201:10808",
-      "latency_ms": 4603
-    },
-    {
-      "protocol": "http",
-      "address": "8.219.97.248:80",
-      "latency_ms": 4640
-    },
-    {
-      "protocol": "socks4",
-      "address": "46.232.249.209:40001",
-      "latency_ms": 4669
-    },
-    {
-      "protocol": "socks5",
-      "address": "45.137.98.74:1080",
-      "latency_ms": 4717
-    },
-    {
-      "protocol": "http",
-      "address": "1.20.101.32:443",
-      "latency_ms": 4733
-    },
-    {
-      "protocol": "http",
-      "address": "85.175.232.22:7999",
-      "latency_ms": 4803
-    },
-    {
-      "protocol": "http",
-      "address": "103.239.41.185:8080",
-      "latency_ms": 4836
-    },
-    {
-      "protocol": "socks4",
-      "address": "177.131.121.208:5432",
-      "latency_ms": 4871
-    },
-    {
-      "protocol": "http",
-      "address": "107.170.73.30:3128",
-      "latency_ms": 4899
-    },
-    {
-      "protocol": "http",
-      "address": "113.53.29.74:80",
-      "latency_ms": 4910
-    },
-    {
-      "protocol": "http",
-      "address": "114.129.19.139:8080",
-      "latency_ms": 4917
-    },
-    {
-      "protocol": "socks5",
-      "address": "1.1.180.176:1080",
-      "latency_ms": 4919
-    },
-    {
-      "protocol": "socks5",
-      "address": "176.62.229.96:1080",
-      "latency_ms": 4936
-    },
-    {
-      "protocol": "socks4",
-      "address": "124.105.29.181:13629",
-      "latency_ms": 4994
-    },
-    {
-      "protocol": "socks5",
-      "address": "176.35.25.216:1080",
-      "latency_ms": 5007
-    },
-    {
-      "protocol": "http",
-      "address": "38.156.14.66:999",
-      "latency_ms": 5084
-    },
-    {
-      "protocol": "socks5",
-      "address": "46.242.19.30:1080",
-      "latency_ms": 5124
-    },
-    {
-      "protocol": "http",
-      "address": "202.179.93.132:58080",
-      "latency_ms": 5244
-    },
-    {
-      "protocol": "socks4",
-      "address": "203.188.245.98:52837",
-      "latency_ms": 5268
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.115.255.225:36331",
-      "latency_ms": 5294
-    },
-    {
-      "protocol": "http",
-      "address": "38.41.0.60:11201",
-      "latency_ms": 5302
-    },
-    {
-      "protocol": "socks5",
-      "address": "148.230.244.96:1080",
-      "latency_ms": 5310
-    },
-    {
-      "protocol": "socks4",
-      "address": "110.34.2.225:1080",
-      "latency_ms": 5351
-    },
-    {
-      "protocol": "http",
-      "address": "111.118.149.40:8080",
-      "latency_ms": 5373
-    },
-    {
-      "protocol": "socks4",
-      "address": "118.70.211.121:60606",
-      "latency_ms": 5381
-    },
-    {
-      "protocol": "http",
-      "address": "113.53.29.135:80",
-      "latency_ms": 5410
-    },
-    {
-      "protocol": "socks4",
-      "address": "180.180.216.90:5678",
-      "latency_ms": 5424
-    },
-    {
-      "protocol": "socks4",
-      "address": "123.25.116.228:1080",
-      "latency_ms": 5465
-    },
-    {
-      "protocol": "socks4",
-      "address": "171.242.14.54:1080",
-      "latency_ms": 5466
-    },
-    {
-      "protocol": "socks5",
-      "address": "45.152.169.128:1080",
-      "latency_ms": 5485
-    },
-    {
-      "protocol": "http",
-      "address": "101.255.120.77:8085",
-      "latency_ms": 5524
-    },
-    {
-      "protocol": "http",
-      "address": "206.135.16.78:999",
-      "latency_ms": 5610
+      "address": "45.238.57.129:1080",
+      "latency_ms": 511
     },
     {
       "protocol": "socks4",
       "address": "181.57.178.146:1080",
-      "latency_ms": 5625
-    },
-    {
-      "protocol": "http",
-      "address": "103.135.48.30:8089",
-      "latency_ms": 5664
-    },
-    {
-      "protocol": "http",
-      "address": "103.177.176.62:8080",
-      "latency_ms": 5668
+      "latency_ms": 519
     },
     {
       "protocol": "socks5",
-      "address": "185.20.47.94:1080",
-      "latency_ms": 5684
+      "address": "145.220.227.24:8080",
+      "latency_ms": 533
     },
     {
       "protocol": "http",
-      "address": "103.166.8.238:3125",
-      "latency_ms": 5725
-    },
-    {
-      "protocol": "http",
-      "address": "103.217.109.202:8080",
-      "latency_ms": 5732
+      "address": "134.209.29.120:3128",
+      "latency_ms": 544
     },
     {
       "protocol": "socks5",
-      "address": "177.253.196.99:1080",
-      "latency_ms": 5758
+      "address": "144.168.118.5:20095",
+      "latency_ms": 549
     },
     {
       "protocol": "http",
-      "address": "103.162.54.91:8080",
-      "latency_ms": 5799
+      "address": "145.220.227.24:8080",
+      "latency_ms": 555
     },
     {
       "protocol": "socks4",
-      "address": "93.93.61.153:1080",
-      "latency_ms": 5808
+      "address": "31.170.19.5:4153",
+      "latency_ms": 601
     },
     {
       "protocol": "http",
-      "address": "103.133.25.247:8080",
-      "latency_ms": 5813
-    },
-    {
-      "protocol": "socks4",
-      "address": "190.89.104.48:5432",
-      "latency_ms": 5814
-    },
-    {
-      "protocol": "http",
-      "address": "103.216.48.124:8080",
-      "latency_ms": 5822
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.140.35.11:4145",
-      "latency_ms": 5853
-    },
-    {
-      "protocol": "http",
-      "address": "103.187.86.34:8182",
-      "latency_ms": 5884
-    },
-    {
-      "protocol": "http",
-      "address": "206.84.38.164:3128",
-      "latency_ms": 5892
-    },
-    {
-      "protocol": "http",
-      "address": "41.78.170.119:8080",
-      "latency_ms": 5915
-    },
-    {
-      "protocol": "http",
-      "address": "91.210.117.184:8080",
-      "latency_ms": 5917
-    },
-    {
-      "protocol": "http",
-      "address": "103.147.246.124:8080",
-      "latency_ms": 5943
-    },
-    {
-      "protocol": "http",
-      "address": "103.158.155.99:8080",
-      "latency_ms": 5953
+      "address": "161.35.70.249:80",
+      "latency_ms": 614
     },
     {
       "protocol": "socks5",
-      "address": "178.253.103.92:1080",
-      "latency_ms": 5969
-    },
-    {
-      "protocol": "http",
-      "address": "119.82.240.78:3128",
-      "latency_ms": 5998
-    },
-    {
-      "protocol": "http",
-      "address": "154.19.38.195:1111",
-      "latency_ms": 6020
+      "address": "148.230.249.114:1080",
+      "latency_ms": 614
     },
     {
       "protocol": "socks4",
-      "address": "110.34.1.212:1080",
-      "latency_ms": 6039
+      "address": "31.170.18.129:4153",
+      "latency_ms": 624
+    },
+    {
+      "protocol": "socks4",
+      "address": "212.5.132.74:5678",
+      "latency_ms": 633
+    },
+    {
+      "protocol": "socks4",
+      "address": "80.78.78.106:65530",
+      "latency_ms": 635
+    },
+    {
+      "protocol": "socks4",
+      "address": "88.213.214.254:4145",
+      "latency_ms": 672
     },
     {
       "protocol": "http",
-      "address": "103.186.58.82:8080",
-      "latency_ms": 6042
+      "address": "176.111.37.5:39811",
+      "latency_ms": 701
+    },
+    {
+      "protocol": "socks4",
+      "address": "46.188.2.42:5678",
+      "latency_ms": 739
     },
     {
       "protocol": "socks5",
-      "address": "27.110.167.149:1080",
-      "latency_ms": 6052
-    },
-    {
-      "protocol": "http",
-      "address": "103.103.145.13:8080",
-      "latency_ms": 6071
+      "address": "172.86.84.97:1092",
+      "latency_ms": 742
     },
     {
       "protocol": "socks4",
-      "address": "185.215.53.217:3629",
-      "latency_ms": 6090
+      "address": "46.8.104.176:1080",
+      "latency_ms": 744
     },
     {
       "protocol": "http",
-      "address": "102.212.135.236:8080",
-      "latency_ms": 6091
-    },
-    {
-      "protocol": "http",
-      "address": "103.122.1.130:8181",
-      "latency_ms": 6163
+      "address": "18.217.248.118:9351",
+      "latency_ms": 771
     },
     {
       "protocol": "socks4",
-      "address": "66.94.112.133:1088",
-      "latency_ms": 6200
-    },
-    {
-      "protocol": "http",
-      "address": "190.235.208.79:8080",
-      "latency_ms": 6241
-    },
-    {
-      "protocol": "http",
-      "address": "87.76.138.51:8080",
-      "latency_ms": 6278
-    },
-    {
-      "protocol": "http",
-      "address": "103.146.54.6:8080",
-      "latency_ms": 6295
-    },
-    {
-      "protocol": "http",
-      "address": "103.70.122.147:8080",
-      "latency_ms": 6297
-    },
-    {
-      "protocol": "http",
-      "address": "201.165.164.22:999",
-      "latency_ms": 6303
+      "address": "45.70.188.10:4153",
+      "latency_ms": 779
     },
     {
       "protocol": "socks4",
-      "address": "202.131.235.138:4153",
-      "latency_ms": 6308
-    },
-    {
-      "protocol": "http",
-      "address": "42.62.177.65:8080",
-      "latency_ms": 6312
+      "address": "195.140.226.32:5678",
+      "latency_ms": 782
     },
     {
       "protocol": "socks4",
-      "address": "116.197.129.170:4145",
-      "latency_ms": 6318
+      "address": "102.38.6.153:1080",
+      "latency_ms": 783
     },
     {
-      "protocol": "http",
-      "address": "36.37.180.40:8080",
-      "latency_ms": 6342
+      "protocol": "socks4",
+      "address": "89.132.170.211:4145",
+      "latency_ms": 783
+    },
+    {
+      "protocol": "socks4",
+      "address": "88.247.31.164:4153",
+      "latency_ms": 789
     },
     {
       "protocol": "socks5",
-      "address": "47.247.130.34:1080",
-      "latency_ms": 6373
+      "address": "176.62.229.96:1080",
+      "latency_ms": 792
     },
     {
       "protocol": "socks4",
-      "address": "117.198.221.34:4153",
-      "latency_ms": 6397
+      "address": "193.43.159.161:1080",
+      "latency_ms": 823
+    },
+    {
+      "protocol": "socks4",
+      "address": "188.132.150.252:1080",
+      "latency_ms": 841
+    },
+    {
+      "protocol": "socks4",
+      "address": "82.137.245.41:1080",
+      "latency_ms": 860
+    },
+    {
+      "protocol": "socks5",
+      "address": "91.107.179.68:10809",
+      "latency_ms": 866
+    },
+    {
+      "protocol": "socks4",
+      "address": "213.165.185.211:4153",
+      "latency_ms": 870
+    },
+    {
+      "protocol": "socks5",
+      "address": "178.158.196.154:1080",
+      "latency_ms": 875
     },
     {
       "protocol": "http",
-      "address": "192.81.249.2:999",
-      "latency_ms": 6399
+      "address": "188.127.227.240:3129",
+      "latency_ms": 904
     },
     {
       "protocol": "http",
-      "address": "190.119.68.43:999",
-      "latency_ms": 6443
+      "address": "149.248.18.106:8118",
+      "latency_ms": 930
+    },
+    {
+      "protocol": "socks5",
+      "address": "132.148.82.125:45605",
+      "latency_ms": 933
     },
     {
       "protocol": "http",
-      "address": "103.165.41.114:3128",
-      "latency_ms": 6473
+      "address": "194.182.187.78:3128",
+      "latency_ms": 945
+    },
+    {
+      "protocol": "socks4",
+      "address": "130.94.88.186:1080",
+      "latency_ms": 963
     },
     {
       "protocol": "http",
-      "address": "180.191.125.194:3128",
-      "latency_ms": 6490
+      "address": "139.162.78.109:80",
+      "latency_ms": 1014
+    },
+    {
+      "protocol": "socks5",
+      "address": "109.201.65.165:1080",
+      "latency_ms": 1073
+    },
+    {
+      "protocol": "socks5",
+      "address": "85.209.47.37:1080",
+      "latency_ms": 1092
+    },
+    {
+      "protocol": "socks5",
+      "address": "85.187.5.96:1080",
+      "latency_ms": 1097
+    },
+    {
+      "protocol": "http",
+      "address": "201.71.137.90:5128",
+      "latency_ms": 1165
+    },
+    {
+      "protocol": "socks5",
+      "address": "78.136.223.79:10808",
+      "latency_ms": 1207
+    },
+    {
+      "protocol": "socks4",
+      "address": "200.105.252.170:5678",
+      "latency_ms": 1210
+    },
+    {
+      "protocol": "http",
+      "address": "200.35.153.56:999",
+      "latency_ms": 1214
+    },
+    {
+      "protocol": "socks4",
+      "address": "45.117.228.97:4145",
+      "latency_ms": 1229
+    },
+    {
+      "protocol": "socks4",
+      "address": "112.78.138.164:5678",
+      "latency_ms": 1239
+    },
+    {
+      "protocol": "socks4",
+      "address": "196.1.182.130:1080",
+      "latency_ms": 1240
+    },
+    {
+      "protocol": "socks4",
+      "address": "36.64.40.173:5678",
+      "latency_ms": 1243
+    },
+    {
+      "protocol": "socks5",
+      "address": "213.6.241.27:1080",
+      "latency_ms": 1262
+    },
+    {
+      "protocol": "socks4",
+      "address": "165.16.192.85:1080",
+      "latency_ms": 1289
+    },
+    {
+      "protocol": "socks5",
+      "address": "123.58.219.171:10808",
+      "latency_ms": 1291
+    },
+    {
+      "protocol": "socks4",
+      "address": "110.77.149.227:4153",
+      "latency_ms": 1297
+    },
+    {
+      "protocol": "socks4",
+      "address": "161.49.100.131:1080",
+      "latency_ms": 1297
+    },
+    {
+      "protocol": "socks4",
+      "address": "111.68.31.134:40385",
+      "latency_ms": 1299
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.154.113.243:4153",
+      "latency_ms": 1310
+    },
+    {
+      "protocol": "socks4",
+      "address": "159.192.97.129:5678",
+      "latency_ms": 1310
+    },
+    {
+      "protocol": "http",
+      "address": "201.184.60.20:999",
+      "latency_ms": 1311
+    },
+    {
+      "protocol": "socks4",
+      "address": "192.232.49.144:1080",
+      "latency_ms": 1325
+    },
+    {
+      "protocol": "socks4",
+      "address": "45.116.230.79:4673",
+      "latency_ms": 1325
+    },
+    {
+      "protocol": "http",
+      "address": "43.155.62.157:443",
+      "latency_ms": 1339
+    },
+    {
+      "protocol": "socks5",
+      "address": "139.59.1.14:1080",
+      "latency_ms": 1342
     },
     {
       "protocol": "socks4",
       "address": "182.53.216.73:4145",
-      "latency_ms": 6500
+      "latency_ms": 1345
+    },
+    {
+      "protocol": "socks4",
+      "address": "116.97.117.27:4153",
+      "latency_ms": 1358
     },
     {
       "protocol": "http",
-      "address": "103.151.218.226:8080",
-      "latency_ms": 6504
+      "address": "139.59.1.14:3128",
+      "latency_ms": 1363
+    },
+    {
+      "protocol": "socks4",
+      "address": "36.95.245.81:5678",
+      "latency_ms": 1387
+    },
+    {
+      "protocol": "socks5",
+      "address": "131.72.177.9:1080",
+      "latency_ms": 1403
+    },
+    {
+      "protocol": "socks4",
+      "address": "181.189.132.74:5678",
+      "latency_ms": 1405
     },
     {
       "protocol": "http",
-      "address": "196.216.132.35:8080",
-      "latency_ms": 6515
+      "address": "45.194.46.80:8080",
+      "latency_ms": 1419
+    },
+    {
+      "protocol": "socks4",
+      "address": "157.10.97.83:2021",
+      "latency_ms": 1420
     },
     {
       "protocol": "http",
-      "address": "103.136.107.60:100",
-      "latency_ms": 6518
+      "address": "128.199.202.122:8080",
+      "latency_ms": 1434
     },
     {
       "protocol": "http",
-      "address": "103.61.16.20:8780",
-      "latency_ms": 6535
+      "address": "203.86.122.227:3128",
+      "latency_ms": 1437
+    },
+    {
+      "protocol": "http",
+      "address": "154.201.127.230:8080",
+      "latency_ms": 1443
+    },
+    {
+      "protocol": "socks5",
+      "address": "144.168.118.11:20074",
+      "latency_ms": 1449
+    },
+    {
+      "protocol": "http",
+      "address": "154.201.126.245:8080",
+      "latency_ms": 1454
+    },
+    {
+      "protocol": "http",
+      "address": "20.235.56.94:8080",
+      "latency_ms": 1470
+    },
+    {
+      "protocol": "http",
+      "address": "202.150.141.98:3128",
+      "latency_ms": 1470
+    },
+    {
+      "protocol": "http",
+      "address": "202.73.27.109:8082",
+      "latency_ms": 1482
+    },
+    {
+      "protocol": "http",
+      "address": "202.73.27.116:1080",
+      "latency_ms": 1496
+    },
+    {
+      "protocol": "http",
+      "address": "201.139.183.210:999",
+      "latency_ms": 1513
+    },
+    {
+      "protocol": "http",
+      "address": "160.22.74.10:1080",
+      "latency_ms": 1519
+    },
+    {
+      "protocol": "socks5",
+      "address": "121.169.46.116:1090",
+      "latency_ms": 1559
+    },
+    {
+      "protocol": "socks4",
+      "address": "185.165.37.168:8889",
+      "latency_ms": 1620
+    },
+    {
+      "protocol": "socks5",
+      "address": "70.190.151.206:1080",
+      "latency_ms": 1622
+    },
+    {
+      "protocol": "socks5",
+      "address": "45.207.219.34:1080",
+      "latency_ms": 1625
+    },
+    {
+      "protocol": "http",
+      "address": "45.194.2.104:8080",
+      "latency_ms": 1632
+    },
+    {
+      "protocol": "socks4",
+      "address": "36.67.88.77:4153",
+      "latency_ms": 1636
+    },
+    {
+      "protocol": "socks5",
+      "address": "194.180.158.62:1080",
+      "latency_ms": 1659
+    },
+    {
+      "protocol": "http",
+      "address": "45.194.90.225:8080",
+      "latency_ms": 1666
+    },
+    {
+      "protocol": "socks4",
+      "address": "113.161.134.128:1080",
+      "latency_ms": 1675
     },
     {
       "protocol": "socks4",
       "address": "202.5.58.74:1080",
-      "latency_ms": 6543
+      "latency_ms": 1678
+    },
+    {
+      "protocol": "socks4",
+      "address": "14.241.242.177:1080",
+      "latency_ms": 1709
+    },
+    {
+      "protocol": "socks4",
+      "address": "91.150.189.122:1080",
+      "latency_ms": 1712
+    },
+    {
+      "protocol": "socks4",
+      "address": "200.70.56.84:1080",
+      "latency_ms": 1759
     },
     {
       "protocol": "http",
-      "address": "79.106.229.115:8989",
-      "latency_ms": 6600
+      "address": "203.175.103.9:3125",
+      "latency_ms": 1786
     },
     {
-      "protocol": "http",
-      "address": "45.190.87.241:999",
-      "latency_ms": 6601
-    },
-    {
-      "protocol": "http",
-      "address": "103.130.82.13:8636",
-      "latency_ms": 6617
-    },
-    {
-      "protocol": "http",
-      "address": "152.231.27.124:999",
-      "latency_ms": 6621
+      "protocol": "socks4",
+      "address": "177.66.43.189:4145",
+      "latency_ms": 1787
     },
     {
       "protocol": "socks5",
-      "address": "67.204.153.223:1080",
-      "latency_ms": 6643
+      "address": "102.0.35.208:1080",
+      "latency_ms": 1808
+    },
+    {
+      "protocol": "socks4",
+      "address": "109.68.189.22:54643",
+      "latency_ms": 1829
+    },
+    {
+      "protocol": "socks5",
+      "address": "176.62.229.17:1080",
+      "latency_ms": 1831
     },
     {
       "protocol": "http",
-      "address": "103.227.187.3:6090",
-      "latency_ms": 6656
+      "address": "67.206.213.202:3120",
+      "latency_ms": 1838
+    },
+    {
+      "protocol": "socks4",
+      "address": "89.250.148.154:4145",
+      "latency_ms": 1849
+    },
+    {
+      "protocol": "socks5",
+      "address": "47.247.130.18:1080",
+      "latency_ms": 1869
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.140.83.101:4145",
+      "latency_ms": 1903
     },
     {
       "protocol": "http",
-      "address": "160.25.196.30:8090",
-      "latency_ms": 6698
+      "address": "201.7.28.13:8080",
+      "latency_ms": 1944
+    },
+    {
+      "protocol": "socks4",
+      "address": "138.124.125.198:1080",
+      "latency_ms": 1946
     },
     {
       "protocol": "http",
-      "address": "103.154.146.74:8080",
-      "latency_ms": 6699
+      "address": "27.147.177.74:12051",
+      "latency_ms": 1974
+    },
+    {
+      "protocol": "socks4",
+      "address": "200.85.137.1:4153",
+      "latency_ms": 1985
+    },
+    {
+      "protocol": "socks4",
+      "address": "190.12.95.170:37209",
+      "latency_ms": 1996
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.111.22.26:58563",
+      "latency_ms": 2004
+    },
+    {
+      "protocol": "socks4",
+      "address": "187.19.127.246:8011",
+      "latency_ms": 2005
+    },
+    {
+      "protocol": "socks4",
+      "address": "181.115.207.115:1080",
+      "latency_ms": 2007
     },
     {
       "protocol": "socks5",
       "address": "177.20.183.4:1080",
-      "latency_ms": 6738
-    },
-    {
-      "protocol": "http",
-      "address": "203.190.46.187:1111",
-      "latency_ms": 6763
-    },
-    {
-      "protocol": "http",
-      "address": "103.176.96.158:8082",
-      "latency_ms": 6836
-    },
-    {
-      "protocol": "http",
-      "address": "103.54.171.46:8080",
-      "latency_ms": 6857
-    },
-    {
-      "protocol": "http",
-      "address": "1.4.141.44:80",
-      "latency_ms": 6866
+      "latency_ms": 2007
     },
     {
       "protocol": "socks5",
-      "address": "212.112.115.242:1080",
-      "latency_ms": 6913
+      "address": "102.38.29.36:1080",
+      "latency_ms": 2045
     },
     {
       "protocol": "http",
-      "address": "103.109.173.171:80",
-      "latency_ms": 6952
-    },
-    {
-      "protocol": "http",
-      "address": "167.249.29.218:999",
-      "latency_ms": 6984
-    },
-    {
-      "protocol": "http",
-      "address": "201.7.31.179:8080",
-      "latency_ms": 6990
-    },
-    {
-      "protocol": "http",
-      "address": "103.195.65.170:80",
-      "latency_ms": 6993
-    },
-    {
-      "protocol": "http",
-      "address": "190.30.61.244:8090",
-      "latency_ms": 7074
-    },
-    {
-      "protocol": "http",
-      "address": "89.43.133.131:8080",
-      "latency_ms": 7093
-    },
-    {
-      "protocol": "http",
-      "address": "102.38.15.44:8080",
-      "latency_ms": 7165
-    },
-    {
-      "protocol": "http",
-      "address": "213.169.33.8:8001",
-      "latency_ms": 7167
-    },
-    {
-      "protocol": "http",
-      "address": "209.97.204.2:8080",
-      "latency_ms": 7215
-    },
-    {
-      "protocol": "http",
-      "address": "200.62.244.92:999",
-      "latency_ms": 7235
-    },
-    {
-      "protocol": "http",
-      "address": "91.122.216.160:8080",
-      "latency_ms": 7272
-    },
-    {
-      "protocol": "http",
-      "address": "178.156.206.253:8118",
-      "latency_ms": 7382
-    },
-    {
-      "protocol": "http",
-      "address": "157.66.16.63:8181",
-      "latency_ms": 7410
-    },
-    {
-      "protocol": "http",
-      "address": "103.152.21.59:3128",
-      "latency_ms": 7445
-    },
-    {
-      "protocol": "http",
-      "address": "103.234.35.159:8080",
-      "latency_ms": 7489
-    },
-    {
-      "protocol": "http",
-      "address": "24.153.226.234:8056",
-      "latency_ms": 7523
-    },
-    {
-      "protocol": "http",
-      "address": "61.190.77.79:1080",
-      "latency_ms": 7606
-    },
-    {
-      "protocol": "http",
-      "address": "102.213.179.113:8080",
-      "latency_ms": 7636
-    },
-    {
-      "protocol": "http",
-      "address": "210.79.140.183:8181",
-      "latency_ms": 7639
-    },
-    {
-      "protocol": "http",
-      "address": "201.7.31.44:8080",
-      "latency_ms": 7642
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.158.13.191:100",
-      "latency_ms": 7672
-    },
-    {
-      "protocol": "socks4",
-      "address": "31.170.17.225:4153",
-      "latency_ms": 7812
-    },
-    {
-      "protocol": "http",
-      "address": "202.59.201.175:8080",
-      "latency_ms": 7820
+      "address": "200.121.48.195:999",
+      "latency_ms": 2061
     },
     {
       "protocol": "socks5",
-      "address": "177.253.163.98:1080",
-      "latency_ms": 7829
-    },
-    {
-      "protocol": "socks4",
-      "address": "159.148.146.65:5678",
-      "latency_ms": 7865
-    },
-    {
-      "protocol": "http",
-      "address": "154.92.17.193:7890",
-      "latency_ms": 7926
-    },
-    {
-      "protocol": "http",
-      "address": "177.234.217.43:999",
-      "latency_ms": 7991
-    },
-    {
-      "protocol": "http",
-      "address": "201.4.64.239:8080",
-      "latency_ms": 8019
-    },
-    {
-      "protocol": "http",
-      "address": "103.255.132.88:1111",
-      "latency_ms": 8039
-    },
-    {
-      "protocol": "http",
-      "address": "103.124.197.227:8080",
-      "latency_ms": 8060
+      "address": "194.186.5.83:1080",
+      "latency_ms": 2167
     },
     {
       "protocol": "socks5",
-      "address": "94.19.13.170:1080",
-      "latency_ms": 8137
-    },
-    {
-      "protocol": "socks4",
-      "address": "176.236.37.132:1080",
-      "latency_ms": 8181
-    },
-    {
-      "protocol": "http",
-      "address": "202.169.229.139:53281",
-      "latency_ms": 8236
+      "address": "199.180.133.183:1080",
+      "latency_ms": 2174
     },
     {
       "protocol": "socks5",
-      "address": "129.151.130.247:1111",
-      "latency_ms": 8360
-    },
-    {
-      "protocol": "socks4",
-      "address": "129.205.200.212:1080",
-      "latency_ms": 8372
-    },
-    {
-      "protocol": "http",
-      "address": "83.222.7.47:3333",
-      "latency_ms": 8383
-    },
-    {
-      "protocol": "socks4",
-      "address": "31.77.134.91:1080",
-      "latency_ms": 8385
-    },
-    {
-      "protocol": "socks4",
-      "address": "103.23.100.9:1080",
-      "latency_ms": 8435
-    },
-    {
-      "protocol": "http",
-      "address": "116.80.96.100:3172",
-      "latency_ms": 8449
-    },
-    {
-      "protocol": "http",
-      "address": "85.189.13.66:8080",
-      "latency_ms": 8484
+      "address": "187.251.248.13:1080",
+      "latency_ms": 2182
     },
     {
       "protocol": "socks5",
-      "address": "46.99.181.38:1080",
-      "latency_ms": 8498
+      "address": "159.224.248.176:60000",
+      "latency_ms": 2202
     },
     {
       "protocol": "http",
-      "address": "103.166.124.227:8080",
-      "latency_ms": 8501
+      "address": "190.235.208.79:8080",
+      "latency_ms": 2219
     },
     {
       "protocol": "socks4",
-      "address": "119.93.82.236:1080",
-      "latency_ms": 8516
+      "address": "129.205.244.158:1080",
+      "latency_ms": 2220
     },
     {
       "protocol": "socks4",
-      "address": "113.53.29.228:13629",
-      "latency_ms": 8533
+      "address": "103.162.106.42:80",
+      "latency_ms": 2228
     },
     {
       "protocol": "socks4",
-      "address": "117.4.26.246:1080",
-      "latency_ms": 8539
-    },
-    {
-      "protocol": "http",
-      "address": "160.191.173.52:8080",
-      "latency_ms": 8587
-    },
-    {
-      "protocol": "http",
-      "address": "85.187.224.21:8080",
-      "latency_ms": 8623
-    },
-    {
-      "protocol": "http",
-      "address": "103.120.76.45:8080",
-      "latency_ms": 8639
-    },
-    {
-      "protocol": "http",
-      "address": "103.166.33.56:8080",
-      "latency_ms": 8710
+      "address": "103.224.48.38:31433",
+      "latency_ms": 2244
     },
     {
       "protocol": "socks5",
-      "address": "188.132.249.148:2026",
-      "latency_ms": 8752
+      "address": "82.116.60.184:1080",
+      "latency_ms": 2248
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.1.105.10:4153",
+      "latency_ms": 2256
+    },
+    {
+      "protocol": "socks4",
+      "address": "182.16.171.42:51459",
+      "latency_ms": 2291
     },
     {
       "protocol": "http",
-      "address": "169.255.77.150:9999",
-      "latency_ms": 8754
+      "address": "210.87.124.36:1111",
+      "latency_ms": 2306
+    },
+    {
+      "protocol": "socks4",
+      "address": "154.79.251.168:1080",
+      "latency_ms": 2307
+    },
+    {
+      "protocol": "socks4",
+      "address": "43.252.236.114:1080",
+      "latency_ms": 2310
+    },
+    {
+      "protocol": "socks4",
+      "address": "165.16.192.6:1080",
+      "latency_ms": 2322
+    },
+    {
+      "protocol": "socks4",
+      "address": "113.161.185.160:1080",
+      "latency_ms": 2344
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.156.15.129:12",
+      "latency_ms": 2355
+    },
+    {
+      "protocol": "socks4",
+      "address": "45.115.115.37:9090",
+      "latency_ms": 2397
     },
     {
       "protocol": "http",
-      "address": "38.41.27.150:11201",
-      "latency_ms": 8776
+      "address": "210.76.195.233:7895",
+      "latency_ms": 2413
     },
     {
       "protocol": "http",
-      "address": "103.189.223.19:7557",
-      "latency_ms": 8778
+      "address": "210.87.93.57:8080",
+      "latency_ms": 2419
+    },
+    {
+      "protocol": "http",
+      "address": "202.47.185.180:8080",
+      "latency_ms": 2507
+    },
+    {
+      "protocol": "socks4",
+      "address": "202.70.80.153:5678",
+      "latency_ms": 2514
+    },
+    {
+      "protocol": "http",
+      "address": "162.255.110.107:8080",
+      "latency_ms": 2557
+    },
+    {
+      "protocol": "http",
+      "address": "103.165.41.114:3128",
+      "latency_ms": 2576
+    },
+    {
+      "protocol": "socks4",
+      "address": "36.88.242.103:1080",
+      "latency_ms": 2607
+    },
+    {
+      "protocol": "socks4",
+      "address": "50.67.100.178:8080",
+      "latency_ms": 2612
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.173.139.214:8080",
+      "latency_ms": 2634
+    },
+    {
+      "protocol": "socks4",
+      "address": "31.57.178.174:1080",
+      "latency_ms": 2651
+    },
+    {
+      "protocol": "socks5",
+      "address": "131.222.244.3:9999",
+      "latency_ms": 2663
+    },
+    {
+      "protocol": "socks4",
+      "address": "41.223.234.116:37259",
+      "latency_ms": 2684
+    },
+    {
+      "protocol": "http",
+      "address": "190.123.83.137:999",
+      "latency_ms": 2687
+    },
+    {
+      "protocol": "http",
+      "address": "206.135.53.53:999",
+      "latency_ms": 2694
+    },
+    {
+      "protocol": "http",
+      "address": "34.105.252.3:3128",
+      "latency_ms": 2738
+    },
+    {
+      "protocol": "socks5",
+      "address": "144.168.118.5:20990",
+      "latency_ms": 2751
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.26.209.206:1080",
+      "latency_ms": 2773
+    },
+    {
+      "protocol": "http",
+      "address": "201.7.31.122:8080",
+      "latency_ms": 2790
+    },
+    {
+      "protocol": "http",
+      "address": "200.111.104.59:3128",
+      "latency_ms": 2814
+    },
+    {
+      "protocol": "http",
+      "address": "128.140.113.110:8081",
+      "latency_ms": 2844
+    },
+    {
+      "protocol": "socks5",
+      "address": "194.182.187.78:1080",
+      "latency_ms": 2852
+    },
+    {
+      "protocol": "socks4",
+      "address": "190.18.170.230:5678",
+      "latency_ms": 2932
+    },
+    {
+      "protocol": "http",
+      "address": "103.90.27.150:8080",
+      "latency_ms": 2935
+    },
+    {
+      "protocol": "socks5",
+      "address": "195.91.129.101:1337",
+      "latency_ms": 2951
+    },
+    {
+      "protocol": "socks5",
+      "address": "118.69.117.165:1080",
+      "latency_ms": 2952
+    },
+    {
+      "protocol": "socks4",
+      "address": "179.189.246.165:5432",
+      "latency_ms": 2968
+    },
+    {
+      "protocol": "socks4",
+      "address": "143.105.96.149:1080",
+      "latency_ms": 2983
+    },
+    {
+      "protocol": "socks4",
+      "address": "14.0.17.29:1080",
+      "latency_ms": 3010
+    },
+    {
+      "protocol": "socks5",
+      "address": "102.0.42.122:1080",
+      "latency_ms": 3037
+    },
+    {
+      "protocol": "http",
+      "address": "192.203.0.198:999",
+      "latency_ms": 3081
+    },
+    {
+      "protocol": "socks4",
+      "address": "114.108.177.104:60984",
+      "latency_ms": 3087
+    },
+    {
+      "protocol": "socks5",
+      "address": "105.224.81.184:1080",
+      "latency_ms": 3098
+    },
+    {
+      "protocol": "http",
+      "address": "212.175.50.85:8085",
+      "latency_ms": 3107
+    },
+    {
+      "protocol": "socks4",
+      "address": "95.182.107.210:1080",
+      "latency_ms": 3109
+    },
+    {
+      "protocol": "http",
+      "address": "198.15.30.206:8080",
+      "latency_ms": 3178
+    },
+    {
+      "protocol": "socks4",
+      "address": "58.147.186.214:35121",
+      "latency_ms": 3218
+    },
+    {
+      "protocol": "socks5",
+      "address": "195.201.246.53:1101",
+      "latency_ms": 3229
+    },
+    {
+      "protocol": "socks5",
+      "address": "47.247.130.178:1080",
+      "latency_ms": 3235
+    },
+    {
+      "protocol": "socks4",
+      "address": "12.11.59.114:1080",
+      "latency_ms": 3269
+    },
+    {
+      "protocol": "socks5",
+      "address": "186.188.185.202:1080",
+      "latency_ms": 3285
+    },
+    {
+      "protocol": "socks4",
+      "address": "117.102.115.158:4153",
+      "latency_ms": 3292
+    },
+    {
+      "protocol": "socks4",
+      "address": "124.41.196.3:1080",
+      "latency_ms": 3315
+    },
+    {
+      "protocol": "socks4",
+      "address": "222.165.234.147:52667",
+      "latency_ms": 3326
+    },
+    {
+      "protocol": "http",
+      "address": "187.190.58.152:80",
+      "latency_ms": 3328
+    },
+    {
+      "protocol": "socks4",
+      "address": "163.227.248.113:8080",
+      "latency_ms": 3342
+    },
+    {
+      "protocol": "http",
+      "address": "190.110.34.253:999",
+      "latency_ms": 3348
+    },
+    {
+      "protocol": "socks4",
+      "address": "202.146.230.102:1080",
+      "latency_ms": 3419
+    },
+    {
+      "protocol": "socks5",
+      "address": "144.168.125.135:20043",
+      "latency_ms": 3429
+    },
+    {
+      "protocol": "http",
+      "address": "45.166.73.129:999",
+      "latency_ms": 3495
+    },
+    {
+      "protocol": "socks5",
+      "address": "71.78.199.161:1080",
+      "latency_ms": 3505
+    },
+    {
+      "protocol": "socks5",
+      "address": "115.127.69.169:12332",
+      "latency_ms": 3520
+    },
+    {
+      "protocol": "http",
+      "address": "102.0.21.136:8080",
+      "latency_ms": 3556
+    },
+    {
+      "protocol": "http",
+      "address": "77.238.79.111:8080",
+      "latency_ms": 3592
+    },
+    {
+      "protocol": "http",
+      "address": "103.154.77.205:1111",
+      "latency_ms": 3594
+    },
+    {
+      "protocol": "http",
+      "address": "103.55.22.52:8090",
+      "latency_ms": 3594
     },
     {
       "protocol": "http",
       "address": "202.136.82.219:8080",
-      "latency_ms": 8788
+      "latency_ms": 3608
     },
     {
       "protocol": "http",
-      "address": "103.70.122.90:8085",
-      "latency_ms": 8818
-    },
-    {
-      "protocol": "http",
-      "address": "83.143.29.225:80",
-      "latency_ms": 8825
-    },
-    {
-      "protocol": "http",
-      "address": "1.10.226.85:8080",
-      "latency_ms": 8826
-    },
-    {
-      "protocol": "http",
-      "address": "116.204.166.4:8080",
-      "latency_ms": 8858
-    },
-    {
-      "protocol": "http",
-      "address": "190.94.218.61:999",
-      "latency_ms": 8872
-    },
-    {
-      "protocol": "http",
-      "address": "103.176.97.223:3127",
-      "latency_ms": 8882
-    },
-    {
-      "protocol": "http",
-      "address": "103.122.1.13:8181",
-      "latency_ms": 8924
-    },
-    {
-      "protocol": "http",
-      "address": "103.162.16.224:8080",
-      "latency_ms": 8926
-    },
-    {
-      "protocol": "http",
-      "address": "103.189.249.143:1111",
-      "latency_ms": 8933
-    },
-    {
-      "protocol": "http",
-      "address": "203.190.44.109:2022",
-      "latency_ms": 8953
-    },
-    {
-      "protocol": "http",
-      "address": "43.248.212.25:8080",
-      "latency_ms": 8977
-    },
-    {
-      "protocol": "http",
-      "address": "89.104.102.209:58080",
-      "latency_ms": 8982
-    },
-    {
-      "protocol": "http",
-      "address": "87.76.138.132:8080",
-      "latency_ms": 8990
-    },
-    {
-      "protocol": "http",
-      "address": "103.179.183.122:8080",
-      "latency_ms": 9011
-    },
-    {
-      "protocol": "http",
-      "address": "186.250.202.104:8080",
-      "latency_ms": 9020
-    },
-    {
-      "protocol": "http",
-      "address": "103.178.42.7:8080",
-      "latency_ms": 9039
-    },
-    {
-      "protocol": "http",
-      "address": "103.172.71.202:1111",
-      "latency_ms": 9099
-    },
-    {
-      "protocol": "http",
-      "address": "45.178.246.7:999",
-      "latency_ms": 9137
-    },
-    {
-      "protocol": "http",
-      "address": "20.83.147.124:3128",
-      "latency_ms": 9140
-    },
-    {
-      "protocol": "http",
-      "address": "89.117.23.143:3128",
-      "latency_ms": 9143
-    },
-    {
-      "protocol": "http",
-      "address": "45.174.175.26:999",
-      "latency_ms": 9160
-    },
-    {
-      "protocol": "http",
-      "address": "45.117.60.148:443",
-      "latency_ms": 9179
-    },
-    {
-      "protocol": "http",
-      "address": "144.79.95.211:8080",
-      "latency_ms": 9232
-    },
-    {
-      "protocol": "http",
-      "address": "203.172.136.211:8080",
-      "latency_ms": 9301
-    },
-    {
-      "protocol": "http",
-      "address": "204.197.162.102:8888",
-      "latency_ms": 9342
-    },
-    {
-      "protocol": "http",
-      "address": "103.124.197.234:8080",
-      "latency_ms": 9381
-    },
-    {
-      "protocol": "http",
-      "address": "45.142.134.5:8080",
-      "latency_ms": 9417
-    },
-    {
-      "protocol": "socks5",
-      "address": "223.25.109.163:8199",
-      "latency_ms": 9437
-    },
-    {
-      "protocol": "http",
-      "address": "201.4.68.252:8080",
-      "latency_ms": 9518
-    },
-    {
-      "protocol": "http",
-      "address": "190.188.131.87:8080",
-      "latency_ms": 9630
-    },
-    {
-      "protocol": "http",
-      "address": "103.166.90.165:8090",
-      "latency_ms": 9642
-    },
-    {
-      "protocol": "http",
-      "address": "45.179.200.89:999",
-      "latency_ms": 9678
-    },
-    {
-      "protocol": "http",
-      "address": "177.234.217.84:999",
-      "latency_ms": 9794
-    },
-    {
-      "protocol": "http",
-      "address": "103.1.50.75:3125",
-      "latency_ms": 9832
+      "address": "202.179.95.174:58080",
+      "latency_ms": 3618
     },
     {
       "protocol": "socks4",
-      "address": "102.0.5.116:1080",
-      "latency_ms": 9871
+      "address": "177.253.226.210:1080",
+      "latency_ms": 3620
+    },
+    {
+      "protocol": "socks4",
+      "address": "101.109.245.200:4153",
+      "latency_ms": 3626
     },
     {
       "protocol": "socks5",
-      "address": "104.238.176.200:10808",
-      "latency_ms": 9879
+      "address": "24.121.176.155:1080",
+      "latency_ms": 3660
+    },
+    {
+      "protocol": "socks4",
+      "address": "91.230.154.221:4145",
+      "latency_ms": 3664
     },
     {
       "protocol": "http",
-      "address": "85.239.232.183:3128",
-      "latency_ms": 9891
+      "address": "177.234.217.83:999",
+      "latency_ms": 3686
     },
     {
-      "protocol": "http",
-      "address": "189.90.248.95:8080",
-      "latency_ms": 9994
+      "protocol": "socks4",
+      "address": "131.161.68.41:35944",
+      "latency_ms": 3710
     },
     {
-      "protocol": "http",
-      "address": "41.209.57.199:80",
-      "latency_ms": 10026
-    },
-    {
-      "protocol": "http",
-      "address": "201.4.68.106:8080",
-      "latency_ms": 10106
-    },
-    {
-      "protocol": "http",
-      "address": "182.253.21.26:46977",
-      "latency_ms": 10140
-    },
-    {
-      "protocol": "http",
-      "address": "119.93.238.244:5050",
-      "latency_ms": 10205
-    },
-    {
-      "protocol": "http",
-      "address": "201.190.178.191:8080",
-      "latency_ms": 10292
-    },
-    {
-      "protocol": "http",
-      "address": "36.94.72.35:3128",
-      "latency_ms": 10605
-    },
-    {
-      "protocol": "http",
-      "address": "103.28.112.184:8080",
-      "latency_ms": 10617
-    },
-    {
-      "protocol": "http",
-      "address": "103.171.240.95:8090",
-      "latency_ms": 10633
-    },
-    {
-      "protocol": "http",
-      "address": "187.190.58.124:8080",
-      "latency_ms": 10639
-    },
-    {
-      "protocol": "http",
-      "address": "79.98.32.73:8080",
-      "latency_ms": 10828
-    },
-    {
-      "protocol": "http",
-      "address": "49.231.230.126:3128",
-      "latency_ms": 10986
-    },
-    {
-      "protocol": "http",
-      "address": "175.29.125.242:8080",
-      "latency_ms": 11110
-    },
-    {
-      "protocol": "http",
-      "address": "201.139.115.206:8080",
-      "latency_ms": 11130
-    },
-    {
-      "protocol": "http",
-      "address": "102.213.248.52:8080",
-      "latency_ms": 11270
-    },
-    {
-      "protocol": "socks5",
-      "address": "103.250.173.108:1080",
-      "latency_ms": 11418
-    },
-    {
-      "protocol": "http",
-      "address": "103.25.220.138:8082",
-      "latency_ms": 11426
-    },
-    {
-      "protocol": "http",
-      "address": "160.25.174.37:8181",
-      "latency_ms": 11501
-    },
-    {
-      "protocol": "http",
-      "address": "177.234.217.85:999",
-      "latency_ms": 11548
-    },
-    {
-      "protocol": "http",
-      "address": "113.53.29.204:80",
-      "latency_ms": 11558
-    },
-    {
-      "protocol": "http",
-      "address": "181.78.216.92:999",
-      "latency_ms": 11560
-    },
-    {
-      "protocol": "http",
-      "address": "177.93.44.37:999",
-      "latency_ms": 11573
-    },
-    {
-      "protocol": "http",
-      "address": "190.60.55.61:8080",
-      "latency_ms": 11574
-    },
-    {
-      "protocol": "http",
-      "address": "186.33.55.77:999",
-      "latency_ms": 11617
-    },
-    {
-      "protocol": "http",
-      "address": "45.161.128.36:8080",
-      "latency_ms": 11755
-    },
-    {
-      "protocol": "http",
-      "address": "103.138.70.155:8080",
-      "latency_ms": 11875
+      "protocol": "socks4",
+      "address": "213.7.196.26:4153",
+      "latency_ms": 3722
     },
     {
       "protocol": "socks5",
       "address": "202.44.106.141:1080",
-      "latency_ms": 11997
+      "latency_ms": 3758
+    },
+    {
+      "protocol": "socks4",
+      "address": "130.193.123.34:5678",
+      "latency_ms": 3834
     },
     {
       "protocol": "http",
-      "address": "192.232.49.146:8181",
-      "latency_ms": 12019
+      "address": "131.0.190.149:8080",
+      "latency_ms": 3846
+    },
+    {
+      "protocol": "socks4",
+      "address": "205.177.85.130:39593",
+      "latency_ms": 3888
+    },
+    {
+      "protocol": "socks4",
+      "address": "190.89.4.182:1080",
+      "latency_ms": 3899
+    },
+    {
+      "protocol": "socks4",
+      "address": "37.26.86.206:4145",
+      "latency_ms": 3924
     },
     {
       "protocol": "http",
-      "address": "49.48.88.132:8080",
-      "latency_ms": 12212
+      "address": "195.226.213.254:8888",
+      "latency_ms": 3967
     },
     {
       "protocol": "http",
-      "address": "152.32.67.243:10101",
-      "latency_ms": 12217
+      "address": "190.14.224.244:999",
+      "latency_ms": 4010
+    },
+    {
+      "protocol": "http",
+      "address": "79.98.34.36:8080",
+      "latency_ms": 4027
+    },
+    {
+      "protocol": "http",
+      "address": "103.139.126.41:3128",
+      "latency_ms": 4041
+    },
+    {
+      "protocol": "http",
+      "address": "69.167.28.43:8118",
+      "latency_ms": 4053
+    },
+    {
+      "protocol": "http",
+      "address": "203.76.220.217:8080",
+      "latency_ms": 4055
+    },
+    {
+      "protocol": "socks4",
+      "address": "81.162.249.129:4153",
+      "latency_ms": 4061
+    },
+    {
+      "protocol": "http",
+      "address": "201.4.65.103:8080",
+      "latency_ms": 4074
+    },
+    {
+      "protocol": "http",
+      "address": "103.76.46.132:8080",
+      "latency_ms": 4082
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.254.57.227:48293",
+      "latency_ms": 4101
+    },
+    {
+      "protocol": "socks5",
+      "address": "94.179.153.218:1080",
+      "latency_ms": 4113
+    },
+    {
+      "protocol": "socks5",
+      "address": "92.43.166.54:1080",
+      "latency_ms": 4115
+    },
+    {
+      "protocol": "socks5",
+      "address": "138.124.125.198:1080",
+      "latency_ms": 4145
+    },
+    {
+      "protocol": "http",
+      "address": "195.34.91.67:8080",
+      "latency_ms": 4148
+    },
+    {
+      "protocol": "http",
+      "address": "177.234.217.46:999",
+      "latency_ms": 4161
+    },
+    {
+      "protocol": "http",
+      "address": "103.103.8.222:8080",
+      "latency_ms": 4179
+    },
+    {
+      "protocol": "http",
+      "address": "161.22.33.169:999",
+      "latency_ms": 4184
+    },
+    {
+      "protocol": "http",
+      "address": "195.5.168.41:8080",
+      "latency_ms": 4189
+    },
+    {
+      "protocol": "http",
+      "address": "45.194.7.19:999",
+      "latency_ms": 4194
+    },
+    {
+      "protocol": "socks4",
+      "address": "179.27.86.36:4153",
+      "latency_ms": 4210
+    },
+    {
+      "protocol": "socks5",
+      "address": "85.132.42.228:1080",
+      "latency_ms": 4214
+    },
+    {
+      "protocol": "http",
+      "address": "177.234.217.45:999",
+      "latency_ms": 4224
+    },
+    {
+      "protocol": "http",
+      "address": "190.60.55.61:8080",
+      "latency_ms": 4225
+    },
+    {
+      "protocol": "http",
+      "address": "45.167.124.30:999",
+      "latency_ms": 4235
+    },
+    {
+      "protocol": "socks4",
+      "address": "117.198.221.34:4153",
+      "latency_ms": 4299
+    },
+    {
+      "protocol": "socks4",
+      "address": "118.70.212.110:60606",
+      "latency_ms": 4319
+    },
+    {
+      "protocol": "http",
+      "address": "103.172.42.209:1111",
+      "latency_ms": 4328
+    },
+    {
+      "protocol": "http",
+      "address": "2.59.43.253:22222",
+      "latency_ms": 4348
+    },
+    {
+      "protocol": "socks4",
+      "address": "110.77.135.70:4145",
+      "latency_ms": 4353
+    },
+    {
+      "protocol": "socks4",
+      "address": "113.163.156.8:1080",
+      "latency_ms": 4359
+    },
+    {
+      "protocol": "socks4",
+      "address": "137.131.46.178:7890",
+      "latency_ms": 4419
+    },
+    {
+      "protocol": "socks4",
+      "address": "118.71.190.189:1080",
+      "latency_ms": 4433
+    },
+    {
+      "protocol": "socks4",
+      "address": "119.93.82.236:1080",
+      "latency_ms": 4434
+    },
+    {
+      "protocol": "http",
+      "address": "187.245.214.244:999",
+      "latency_ms": 4479
+    },
+    {
+      "protocol": "socks4",
+      "address": "116.212.156.72:1080",
+      "latency_ms": 4486
+    },
+    {
+      "protocol": "socks4",
+      "address": "14.0.20.102:1080",
+      "latency_ms": 4505
+    },
+    {
+      "protocol": "socks4",
+      "address": "170.81.140.79:61437",
+      "latency_ms": 4512
+    },
+    {
+      "protocol": "socks4",
+      "address": "114.130.89.94:1080",
+      "latency_ms": 4523
+    },
+    {
+      "protocol": "http",
+      "address": "196.251.195.157:8084",
+      "latency_ms": 4528
+    },
+    {
+      "protocol": "http",
+      "address": "129.153.97.250:9443",
+      "latency_ms": 4557
+    },
+    {
+      "protocol": "http",
+      "address": "191.97.16.15:999",
+      "latency_ms": 4559
+    },
+    {
+      "protocol": "socks5",
+      "address": "1.1.176.212:1080",
+      "latency_ms": 4580
+    },
+    {
+      "protocol": "http",
+      "address": "197.248.86.237:32650",
+      "latency_ms": 4599
+    },
+    {
+      "protocol": "http",
+      "address": "190.97.231.0:999",
+      "latency_ms": 4602
+    },
+    {
+      "protocol": "http",
+      "address": "103.78.98.74:8888",
+      "latency_ms": 4608
+    },
+    {
+      "protocol": "socks4",
+      "address": "201.184.177.10:4153",
+      "latency_ms": 4640
+    },
+    {
+      "protocol": "http",
+      "address": "154.59.56.76:999",
+      "latency_ms": 4708
+    },
+    {
+      "protocol": "http",
+      "address": "152.231.29.36:999",
+      "latency_ms": 4710
+    },
+    {
+      "protocol": "http",
+      "address": "124.40.249.207:8080",
+      "latency_ms": 4716
+    },
+    {
+      "protocol": "socks4",
+      "address": "177.92.78.138:1080",
+      "latency_ms": 4721
+    },
+    {
+      "protocol": "http",
+      "address": "158.180.35.21:8888",
+      "latency_ms": 4723
+    },
+    {
+      "protocol": "http",
+      "address": "49.48.115.188:8080",
+      "latency_ms": 4746
+    },
+    {
+      "protocol": "http",
+      "address": "68.225.17.237:4228",
+      "latency_ms": 4747
+    },
+    {
+      "protocol": "socks4",
+      "address": "200.14.57.4:4153",
+      "latency_ms": 4755
+    },
+    {
+      "protocol": "socks4",
+      "address": "189.50.138.10:5678",
+      "latency_ms": 4762
+    },
+    {
+      "protocol": "socks4",
+      "address": "77.232.155.2:1080",
+      "latency_ms": 4771
+    },
+    {
+      "protocol": "http",
+      "address": "190.97.254.154:8080",
+      "latency_ms": 4820
+    },
+    {
+      "protocol": "socks4",
+      "address": "154.79.246.102:1080",
+      "latency_ms": 4899
+    },
+    {
+      "protocol": "socks5",
+      "address": "210.76.195.233:7895",
+      "latency_ms": 4900
+    },
+    {
+      "protocol": "socks5",
+      "address": "203.189.135.140:1080",
+      "latency_ms": 4908
+    },
+    {
+      "protocol": "http",
+      "address": "200.24.141.161:999",
+      "latency_ms": 4914
+    },
+    {
+      "protocol": "socks5",
+      "address": "172.80.117.43:20990",
+      "latency_ms": 4921
+    },
+    {
+      "protocol": "http",
+      "address": "191.242.224.185:3100",
+      "latency_ms": 4922
+    },
+    {
+      "protocol": "socks4",
+      "address": "176.235.182.90:1080",
+      "latency_ms": 4934
+    },
+    {
+      "protocol": "http",
+      "address": "103.122.65.242:8080",
+      "latency_ms": 4946
+    },
+    {
+      "protocol": "http",
+      "address": "210.176.114.190:8080",
+      "latency_ms": 4966
+    },
+    {
+      "protocol": "http",
+      "address": "45.190.86.19:999",
+      "latency_ms": 4969
+    },
+    {
+      "protocol": "http",
+      "address": "173.212.207.102:1214",
+      "latency_ms": 4973
+    },
+    {
+      "protocol": "http",
+      "address": "190.93.179.125:999",
+      "latency_ms": 4989
+    },
+    {
+      "protocol": "http",
+      "address": "89.251.21.164:8080",
+      "latency_ms": 5013
+    },
+    {
+      "protocol": "http",
+      "address": "24.152.58.125:999",
+      "latency_ms": 5016
+    },
+    {
+      "protocol": "http",
+      "address": "165.101.102.239:8080",
+      "latency_ms": 5026
+    },
+    {
+      "protocol": "socks4",
+      "address": "79.175.41.237:1080",
+      "latency_ms": 5032
+    },
+    {
+      "protocol": "socks5",
+      "address": "152.249.238.32:1080",
+      "latency_ms": 5047
+    },
+    {
+      "protocol": "http",
+      "address": "115.79.70.69:8470",
+      "latency_ms": 5069
+    },
+    {
+      "protocol": "http",
+      "address": "45.117.60.149:8090",
+      "latency_ms": 5080
+    },
+    {
+      "protocol": "socks4",
+      "address": "31.148.13.96:1080",
+      "latency_ms": 5109
+    },
+    {
+      "protocol": "socks5",
+      "address": "144.168.115.219:20992",
+      "latency_ms": 5148
+    },
+    {
+      "protocol": "socks5",
+      "address": "200.114.67.49:1080",
+      "latency_ms": 5166
+    },
+    {
+      "protocol": "socks4",
+      "address": "102.38.24.77:1080",
+      "latency_ms": 5176
+    },
+    {
+      "protocol": "socks4",
+      "address": "45.207.198.78:1080",
+      "latency_ms": 5186
+    },
+    {
+      "protocol": "http",
+      "address": "179.57.172.172:999",
+      "latency_ms": 5188
+    },
+    {
+      "protocol": "http",
+      "address": "31.57.178.195:8080",
+      "latency_ms": 5321
+    },
+    {
+      "protocol": "socks4",
+      "address": "14.241.241.185:4145",
+      "latency_ms": 5337
+    },
+    {
+      "protocol": "socks4",
+      "address": "61.7.147.227:4145",
+      "latency_ms": 5350
+    },
+    {
+      "protocol": "socks4",
+      "address": "210.76.195.233:7895",
+      "latency_ms": 5364
+    },
+    {
+      "protocol": "socks4",
+      "address": "121.200.60.122:4153",
+      "latency_ms": 5373
+    },
+    {
+      "protocol": "http",
+      "address": "116.80.96.103:3172",
+      "latency_ms": 5389
+    },
+    {
+      "protocol": "socks4",
+      "address": "36.95.189.165:5678",
+      "latency_ms": 5396
+    },
+    {
+      "protocol": "http",
+      "address": "85.189.13.158:8080",
+      "latency_ms": 5399
+    },
+    {
+      "protocol": "socks4",
+      "address": "129.205.200.212:1080",
+      "latency_ms": 5446
+    },
+    {
+      "protocol": "http",
+      "address": "209.14.115.109:9999",
+      "latency_ms": 5467
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.169.38.241:8080",
+      "latency_ms": 5467
+    },
+    {
+      "protocol": "socks4",
+      "address": "180.211.93.111:3108",
+      "latency_ms": 5480
+    },
+    {
+      "protocol": "socks5",
+      "address": "104.222.242.137:20163",
+      "latency_ms": 5522
+    },
+    {
+      "protocol": "http",
+      "address": "46.23.61.97:8080",
+      "latency_ms": 5621
+    },
+    {
+      "protocol": "http",
+      "address": "177.130.104.86:33333",
+      "latency_ms": 5648
+    },
+    {
+      "protocol": "socks5",
+      "address": "195.88.119.218:1080",
+      "latency_ms": 5661
+    },
+    {
+      "protocol": "http",
+      "address": "62.68.48.22:8080",
+      "latency_ms": 5667
+    },
+    {
+      "protocol": "http",
+      "address": "103.160.205.244:8181",
+      "latency_ms": 5686
+    },
+    {
+      "protocol": "socks4",
+      "address": "77.65.50.118:34159",
+      "latency_ms": 5722
+    },
+    {
+      "protocol": "socks4",
+      "address": "200.192.236.242:1080",
+      "latency_ms": 5750
+    },
+    {
+      "protocol": "socks4",
+      "address": "129.205.201.80:1080",
+      "latency_ms": 5752
+    },
+    {
+      "protocol": "socks4",
+      "address": "122.15.255.229:60606",
+      "latency_ms": 5767
+    },
+    {
+      "protocol": "socks5",
+      "address": "192.82.55.118:1080",
+      "latency_ms": 5768
+    },
+    {
+      "protocol": "socks4",
+      "address": "77.238.79.111:5678",
+      "latency_ms": 5856
+    },
+    {
+      "protocol": "socks5",
+      "address": "197.211.192.146:1080",
+      "latency_ms": 5860
+    },
+    {
+      "protocol": "http",
+      "address": "191.97.13.27:9090",
+      "latency_ms": 5903
+    },
+    {
+      "protocol": "socks4",
+      "address": "186.233.1.27:1080",
+      "latency_ms": 5945
+    },
+    {
+      "protocol": "http",
+      "address": "189.90.248.95:8080",
+      "latency_ms": 5961
+    },
+    {
+      "protocol": "socks5",
+      "address": "1.1.180.176:1080",
+      "latency_ms": 5995
+    },
+    {
+      "protocol": "http",
+      "address": "201.4.68.80:8080",
+      "latency_ms": 6009
+    },
+    {
+      "protocol": "http",
+      "address": "190.94.232.3:999",
+      "latency_ms": 6010
+    },
+    {
+      "protocol": "http",
+      "address": "188.211.30.65:8787",
+      "latency_ms": 6028
+    },
+    {
+      "protocol": "socks5",
+      "address": "177.26.117.41:1080",
+      "latency_ms": 6039
+    },
+    {
+      "protocol": "http",
+      "address": "188.132.249.98:8080",
+      "latency_ms": 6080
+    },
+    {
+      "protocol": "http",
+      "address": "103.178.3.253:8818",
+      "latency_ms": 6090
+    },
+    {
+      "protocol": "socks5",
+      "address": "103.142.255.32:1080",
+      "latency_ms": 6097
+    },
+    {
+      "protocol": "http",
+      "address": "201.28.86.18:61804",
+      "latency_ms": 6114
+    },
+    {
+      "protocol": "http",
+      "address": "203.190.113.94:8079",
+      "latency_ms": 6126
+    },
+    {
+      "protocol": "socks5",
+      "address": "138.3.218.141:54261",
+      "latency_ms": 6138
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.139.246.166:5678",
+      "latency_ms": 6226
+    },
+    {
+      "protocol": "http",
+      "address": "200.110.106.72:999",
+      "latency_ms": 6239
+    },
+    {
+      "protocol": "socks5",
+      "address": "223.25.109.146:8199",
+      "latency_ms": 6242
+    },
+    {
+      "protocol": "http",
+      "address": "186.250.160.37:8090",
+      "latency_ms": 6248
+    },
+    {
+      "protocol": "socks5",
+      "address": "183.80.198.19:1080",
+      "latency_ms": 6250
+    },
+    {
+      "protocol": "socks4",
+      "address": "36.92.186.59:1080",
+      "latency_ms": 6282
+    },
+    {
+      "protocol": "http",
+      "address": "181.225.68.73:999",
+      "latency_ms": 6308
+    },
+    {
+      "protocol": "socks4",
+      "address": "123.253.124.28:5678",
+      "latency_ms": 6318
+    },
+    {
+      "protocol": "socks4",
+      "address": "121.139.218.165:43295",
+      "latency_ms": 6340
+    },
+    {
+      "protocol": "http",
+      "address": "190.12.150.244:999",
+      "latency_ms": 6389
+    },
+    {
+      "protocol": "http",
+      "address": "190.128.201.236:3128",
+      "latency_ms": 6391
+    },
+    {
+      "protocol": "socks5",
+      "address": "103.96.233.10:1080",
+      "latency_ms": 6412
+    },
+    {
+      "protocol": "socks4",
+      "address": "110.34.2.225:1080",
+      "latency_ms": 6417
+    },
+    {
+      "protocol": "http",
+      "address": "102.213.179.113:8080",
+      "latency_ms": 6441
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.158.252.57:1080",
+      "latency_ms": 6461
+    },
+    {
+      "protocol": "socks4",
+      "address": "110.34.8.100:1080",
+      "latency_ms": 6461
+    },
+    {
+      "protocol": "socks4",
+      "address": "1.179.172.45:31225",
+      "latency_ms": 6483
+    },
+    {
+      "protocol": "socks4",
+      "address": "113.53.29.228:13629",
+      "latency_ms": 6504
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.97.225.145:80",
+      "latency_ms": 6505
+    },
+    {
+      "protocol": "http",
+      "address": "126.209.106.110:8087",
+      "latency_ms": 6574
+    },
+    {
+      "protocol": "http",
+      "address": "187.245.214.245:999",
+      "latency_ms": 6582
+    },
+    {
+      "protocol": "http",
+      "address": "49.156.23.65:8082",
+      "latency_ms": 6601
+    },
+    {
+      "protocol": "http",
+      "address": "190.93.182.102:3128",
+      "latency_ms": 6638
+    },
+    {
+      "protocol": "socks5",
+      "address": "138.255.231.124:1080",
+      "latency_ms": 6638
+    },
+    {
+      "protocol": "http",
+      "address": "216.176.200.37:3128",
+      "latency_ms": 6707
+    },
+    {
+      "protocol": "socks5",
+      "address": "83.172.43.66:1080",
+      "latency_ms": 6724
+    },
+    {
+      "protocol": "socks4",
+      "address": "38.244.29.162:1080",
+      "latency_ms": 6753
+    },
+    {
+      "protocol": "http",
+      "address": "185.153.92.1:3128",
+      "latency_ms": 6760
+    },
+    {
+      "protocol": "socks4",
+      "address": "62.201.212.198:4673",
+      "latency_ms": 6778
+    },
+    {
+      "protocol": "http",
+      "address": "45.66.55.164:8081",
+      "latency_ms": 6821
+    },
+    {
+      "protocol": "http",
+      "address": "49.149.184.194:8082",
+      "latency_ms": 6848
+    },
+    {
+      "protocol": "http",
+      "address": "193.43.159.165:8080",
+      "latency_ms": 6867
+    },
+    {
+      "protocol": "http",
+      "address": "203.150.128.30:8080",
+      "latency_ms": 6917
+    },
+    {
+      "protocol": "http",
+      "address": "165.101.43.43:8080",
+      "latency_ms": 6940
+    },
+    {
+      "protocol": "http",
+      "address": "45.10.53.62:81",
+      "latency_ms": 6945
+    },
+    {
+      "protocol": "http",
+      "address": "82.41.42.130:8181",
+      "latency_ms": 6949
+    },
+    {
+      "protocol": "http",
+      "address": "49.151.182.214:8082",
+      "latency_ms": 6953
+    },
+    {
+      "protocol": "http",
+      "address": "102.68.128.215:8080",
+      "latency_ms": 6968
+    },
+    {
+      "protocol": "http",
+      "address": "102.0.21.148:8080",
+      "latency_ms": 7028
+    },
+    {
+      "protocol": "http",
+      "address": "138.117.13.2:999",
+      "latency_ms": 7042
+    },
+    {
+      "protocol": "socks5",
+      "address": "90.188.250.169:1080",
+      "latency_ms": 7044
+    },
+    {
+      "protocol": "socks5",
+      "address": "118.69.180.41:1080",
+      "latency_ms": 7076
+    },
+    {
+      "protocol": "http",
+      "address": "95.170.205.202:8080",
+      "latency_ms": 7102
+    },
+    {
+      "protocol": "socks5",
+      "address": "202.166.205.232:1080",
+      "latency_ms": 7109
+    },
+    {
+      "protocol": "http",
+      "address": "113.212.109.194:8080",
+      "latency_ms": 7120
+    },
+    {
+      "protocol": "socks4",
+      "address": "45.198.23.10:1080",
+      "latency_ms": 7138
+    },
+    {
+      "protocol": "http",
+      "address": "200.115.96.50:999",
+      "latency_ms": 7187
+    },
+    {
+      "protocol": "http",
+      "address": "103.156.57.135:9988",
+      "latency_ms": 7221
+    },
+    {
+      "protocol": "http",
+      "address": "103.193.145.231:8080",
+      "latency_ms": 7237
+    },
+    {
+      "protocol": "http",
+      "address": "9.246.72.52:8080",
+      "latency_ms": 7342
+    },
+    {
+      "protocol": "http",
+      "address": "102.165.120.111:3128",
+      "latency_ms": 7488
+    },
+    {
+      "protocol": "socks4",
+      "address": "117.4.26.246:1080",
+      "latency_ms": 7522
+    },
+    {
+      "protocol": "http",
+      "address": "103.155.169.202:8299",
+      "latency_ms": 7545
+    },
+    {
+      "protocol": "socks5",
+      "address": "69.87.200.101:20001",
+      "latency_ms": 7583
+    },
+    {
+      "protocol": "http",
+      "address": "187.245.220.100:999",
+      "latency_ms": 7633
+    },
+    {
+      "protocol": "http",
+      "address": "103.247.14.27:3125",
+      "latency_ms": 7653
+    },
+    {
+      "protocol": "http",
+      "address": "186.148.180.131:999",
+      "latency_ms": 7683
+    },
+    {
+      "protocol": "http",
+      "address": "41.78.184.38:8080",
+      "latency_ms": 7750
+    },
+    {
+      "protocol": "http",
+      "address": "187.143.206.162:3128",
+      "latency_ms": 7757
+    },
+    {
+      "protocol": "socks5",
+      "address": "171.248.252.228:1080",
+      "latency_ms": 7763
+    },
+    {
+      "protocol": "socks4",
+      "address": "177.26.112.65:5678",
+      "latency_ms": 7776
+    },
+    {
+      "protocol": "socks4",
+      "address": "181.236.221.138:4145",
+      "latency_ms": 7785
+    },
+    {
+      "protocol": "http",
+      "address": "192.147.114.23:3127",
+      "latency_ms": 7795
+    },
+    {
+      "protocol": "socks5",
+      "address": "170.254.172.189:1080",
+      "latency_ms": 7816
+    },
+    {
+      "protocol": "socks4",
+      "address": "91.92.80.199:4145",
+      "latency_ms": 7821
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.231.105.158:4145",
+      "latency_ms": 7841
+    },
+    {
+      "protocol": "http",
+      "address": "103.177.153.121:8080",
+      "latency_ms": 7847
+    },
+    {
+      "protocol": "socks4",
+      "address": "45.207.198.253:1080",
+      "latency_ms": 7894
+    },
+    {
+      "protocol": "socks4",
+      "address": "79.106.170.158:4145",
+      "latency_ms": 7899
+    },
+    {
+      "protocol": "http",
+      "address": "203.201.190.51:8080",
+      "latency_ms": 7912
+    },
+    {
+      "protocol": "http",
+      "address": "27.112.66.122:8181",
+      "latency_ms": 7932
+    },
+    {
+      "protocol": "socks4",
+      "address": "94.253.95.241:3629",
+      "latency_ms": 7935
+    },
+    {
+      "protocol": "socks5",
+      "address": "190.218.74.74:1080",
+      "latency_ms": 7953
+    },
+    {
+      "protocol": "http",
+      "address": "45.142.134.5:8080",
+      "latency_ms": 7958
+    },
+    {
+      "protocol": "http",
+      "address": "185.8.148.81:8085",
+      "latency_ms": 7976
+    },
+    {
+      "protocol": "socks5",
+      "address": "47.85.13.198:1080",
+      "latency_ms": 7989
+    },
+    {
+      "protocol": "http",
+      "address": "124.106.107.229:3128",
+      "latency_ms": 8052
+    },
+    {
+      "protocol": "http",
+      "address": "186.250.202.104:8080",
+      "latency_ms": 8124
+    },
+    {
+      "protocol": "socks5",
+      "address": "94.228.240.23:1080",
+      "latency_ms": 8134
+    },
+    {
+      "protocol": "http",
+      "address": "49.147.98.150:5050",
+      "latency_ms": 8142
+    },
+    {
+      "protocol": "socks5",
+      "address": "36.92.193.99:1080",
+      "latency_ms": 8207
+    },
+    {
+      "protocol": "socks4",
+      "address": "102.203.101.103:1080",
+      "latency_ms": 8215
+    },
+    {
+      "protocol": "socks5",
+      "address": "172.80.122.50:20990",
+      "latency_ms": 8251
+    },
+    {
+      "protocol": "http",
+      "address": "103.169.133.118:8080",
+      "latency_ms": 8253
+    },
+    {
+      "protocol": "http",
+      "address": "106.0.158.114:8080",
+      "latency_ms": 8277
+    },
+    {
+      "protocol": "http",
+      "address": "45.238.112.229:56789",
+      "latency_ms": 8332
+    },
+    {
+      "protocol": "socks4",
+      "address": "46.151.118.108:5678",
+      "latency_ms": 8345
+    },
+    {
+      "protocol": "http",
+      "address": "89.43.133.131:8080",
+      "latency_ms": 8346
+    },
+    {
+      "protocol": "http",
+      "address": "122.53.48.41:8080",
+      "latency_ms": 8353
+    },
+    {
+      "protocol": "http",
+      "address": "161.18.226.135:8080",
+      "latency_ms": 8353
+    },
+    {
+      "protocol": "socks4",
+      "address": "43.230.196.98:48200",
+      "latency_ms": 8363
+    },
+    {
+      "protocol": "http",
+      "address": "85.66.19.69:18080",
+      "latency_ms": 8372
+    },
+    {
+      "protocol": "http",
+      "address": "27.49.76.149:8082",
+      "latency_ms": 8391
+    },
+    {
+      "protocol": "http",
+      "address": "45.177.16.129:999",
+      "latency_ms": 8457
+    },
+    {
+      "protocol": "http",
+      "address": "212.252.71.20:8080",
+      "latency_ms": 8473
+    },
+    {
+      "protocol": "socks4",
+      "address": "122.252.179.66:5678",
+      "latency_ms": 8518
+    },
+    {
+      "protocol": "http",
+      "address": "219.94.75.2:8080",
+      "latency_ms": 8607
+    },
+    {
+      "protocol": "socks4",
+      "address": "103.37.82.134:39873",
+      "latency_ms": 8616
+    },
+    {
+      "protocol": "http",
+      "address": "46.173.211.221:12880",
+      "latency_ms": 8624
+    },
+    {
+      "protocol": "socks5",
+      "address": "104.222.242.132:20189",
+      "latency_ms": 8626
+    },
+    {
+      "protocol": "http",
+      "address": "179.253.72.49:1080",
+      "latency_ms": 8691
+    },
+    {
+      "protocol": "http",
+      "address": "103.158.210.80:8082",
+      "latency_ms": 8726
+    },
+    {
+      "protocol": "http",
+      "address": "201.62.125.142:8080",
+      "latency_ms": 8741
+    },
+    {
+      "protocol": "http",
+      "address": "148.230.4.229:999",
+      "latency_ms": 8759
+    },
+    {
+      "protocol": "http",
+      "address": "152.32.77.213:8095",
+      "latency_ms": 8770
+    },
+    {
+      "protocol": "http",
+      "address": "45.228.233.78:999",
+      "latency_ms": 8811
+    },
+    {
+      "protocol": "http",
+      "address": "103.122.64.150:8080",
+      "latency_ms": 8829
+    },
+    {
+      "protocol": "http",
+      "address": "188.132.249.103:8080",
+      "latency_ms": 8831
+    },
+    {
+      "protocol": "http",
+      "address": "38.41.27.150:11201",
+      "latency_ms": 8847
+    },
+    {
+      "protocol": "socks5",
+      "address": "149.88.72.174:5555",
+      "latency_ms": 8929
+    },
+    {
+      "protocol": "socks5",
+      "address": "103.76.149.140:1080",
+      "latency_ms": 8960
+    },
+    {
+      "protocol": "socks5",
+      "address": "143.105.153.7:1080",
+      "latency_ms": 9005
+    },
+    {
+      "protocol": "socks5",
+      "address": "47.247.129.218:1080",
+      "latency_ms": 9014
+    },
+    {
+      "protocol": "http",
+      "address": "195.250.92.58:8080",
+      "latency_ms": 9015
+    },
+    {
+      "protocol": "http",
+      "address": "103.69.59.38:8080",
+      "latency_ms": 9105
+    },
+    {
+      "protocol": "http",
+      "address": "190.83.40.166:3128",
+      "latency_ms": 9107
     },
     {
       "protocol": "socks4",
       "address": "43.130.38.45:51029",
-      "latency_ms": 12301
+      "latency_ms": 9240
     },
     {
       "protocol": "http",
-      "address": "157.15.139.103:8080",
-      "latency_ms": 12509
+      "address": "202.58.64.41:1111",
+      "latency_ms": 9249
     },
     {
       "protocol": "http",
-      "address": "103.94.133.20:8080",
-      "latency_ms": 12559
+      "address": "201.65.173.178:8080",
+      "latency_ms": 9295
     },
     {
       "protocol": "http",
-      "address": "81.168.119.85:443",
-      "latency_ms": 13007
-    },
-    {
-      "protocol": "http",
-      "address": "103.192.174.157:8080",
-      "latency_ms": 13008
-    },
-    {
-      "protocol": "http",
-      "address": "160.19.146.89:2022",
-      "latency_ms": 13227
-    },
-    {
-      "protocol": "http",
-      "address": "41.220.131.48:8040",
-      "latency_ms": 13335
+      "address": "91.107.186.23:8081",
+      "latency_ms": 9406
     },
     {
       "protocol": "socks5",
-      "address": "47.247.130.14:1080",
-      "latency_ms": 13410
+      "address": "69.87.200.101:20992",
+      "latency_ms": 9445
+    },
+    {
+      "protocol": "http",
+      "address": "45.149.24.147:8080",
+      "latency_ms": 9511
+    },
+    {
+      "protocol": "http",
+      "address": "210.4.73.190:8585",
+      "latency_ms": 9621
+    },
+    {
+      "protocol": "http",
+      "address": "157.15.0.144:8112",
+      "latency_ms": 9681
+    },
+    {
+      "protocol": "http",
+      "address": "103.124.138.70:8090",
+      "latency_ms": 9716
+    },
+    {
+      "protocol": "http",
+      "address": "197.232.158.189:41890",
+      "latency_ms": 9767
+    },
+    {
+      "protocol": "http",
+      "address": "179.1.151.25:3128",
+      "latency_ms": 9797
+    },
+    {
+      "protocol": "http",
+      "address": "102.0.32.118:8080",
+      "latency_ms": 9817
+    },
+    {
+      "protocol": "http",
+      "address": "190.0.246.211:4040",
+      "latency_ms": 9849
+    },
+    {
+      "protocol": "http",
+      "address": "103.217.213.124:32650",
+      "latency_ms": 9919
+    },
+    {
+      "protocol": "http",
+      "address": "8.242.153.172:999",
+      "latency_ms": 9924
+    },
+    {
+      "protocol": "http",
+      "address": "161.22.32.31:8080",
+      "latency_ms": 9975
+    },
+    {
+      "protocol": "http",
+      "address": "103.158.242.62:83",
+      "latency_ms": 10068
+    },
+    {
+      "protocol": "http",
+      "address": "185.78.113.230:81",
+      "latency_ms": 10258
+    },
+    {
+      "protocol": "http",
+      "address": "41.209.57.199:80",
+      "latency_ms": 10264
+    },
+    {
+      "protocol": "http",
+      "address": "163.223.150.78:8090",
+      "latency_ms": 10269
+    },
+    {
+      "protocol": "http",
+      "address": "85.208.200.185:8081",
+      "latency_ms": 10404
+    },
+    {
+      "protocol": "http",
+      "address": "188.127.247.152:3128",
+      "latency_ms": 10522
+    },
+    {
+      "protocol": "http",
+      "address": "45.190.78.132:999",
+      "latency_ms": 10647
+    },
+    {
+      "protocol": "http",
+      "address": "103.106.236.19:3128",
+      "latency_ms": 10698
+    },
+    {
+      "protocol": "http",
+      "address": "201.71.2.41:999",
+      "latency_ms": 10745
+    },
+    {
+      "protocol": "http",
+      "address": "102.0.19.204:8080",
+      "latency_ms": 10978
+    },
+    {
+      "protocol": "http",
+      "address": "1.10.226.85:8080",
+      "latency_ms": 11080
+    },
+    {
+      "protocol": "http",
+      "address": "36.95.208.13:8080",
+      "latency_ms": 11085
+    },
+    {
+      "protocol": "http",
+      "address": "112.198.200.44:8082",
+      "latency_ms": 11415
+    },
+    {
+      "protocol": "http",
+      "address": "103.172.71.203:8080",
+      "latency_ms": 11470
+    },
+    {
+      "protocol": "http",
+      "address": "103.133.27.239:8080",
+      "latency_ms": 11549
+    },
+    {
+      "protocol": "http",
+      "address": "103.247.22.57:2022",
+      "latency_ms": 11717
+    },
+    {
+      "protocol": "http",
+      "address": "200.5.26.3:8087",
+      "latency_ms": 11755
+    },
+    {
+      "protocol": "http",
+      "address": "41.220.135.11:8080",
+      "latency_ms": 11760
+    },
+    {
+      "protocol": "http",
+      "address": "170.238.38.15:8080",
+      "latency_ms": 11776
+    },
+    {
+      "protocol": "http",
+      "address": "103.148.45.51:8080",
+      "latency_ms": 11801
+    },
+    {
+      "protocol": "http",
+      "address": "103.68.215.46:8080",
+      "latency_ms": 11973
     },
     {
       "protocol": "socks4",
-      "address": "86.110.194.159:1080",
-      "latency_ms": 14291
+      "address": "109.235.188.171:1080",
+      "latency_ms": 12199
     },
     {
       "protocol": "http",
-      "address": "103.156.75.41:8181",
-      "latency_ms": 14813
+      "address": "190.60.58.236:999",
+      "latency_ms": 12380
     },
     {
       "protocol": "http",
-      "address": "79.98.32.137:8080",
-      "latency_ms": 16213
+      "address": "103.156.177.40:8080",
+      "latency_ms": 12546
+    },
+    {
+      "protocol": "socks5",
+      "address": "154.72.202.230:1080",
+      "latency_ms": 12789
     },
     {
       "protocol": "http",
-      "address": "18.166.56.240:10053",
-      "latency_ms": 16398
+      "address": "103.26.176.31:8080",
+      "latency_ms": 13116
+    },
+    {
+      "protocol": "http",
+      "address": "62.213.13.54:3128",
+      "latency_ms": 13179
+    },
+    {
+      "protocol": "http",
+      "address": "103.213.131.79:8085",
+      "latency_ms": 13322
+    },
+    {
+      "protocol": "http",
+      "address": "91.197.77.118:443",
+      "latency_ms": 13411
+    },
+    {
+      "protocol": "http",
+      "address": "161.22.33.160:999",
+      "latency_ms": 13570
+    },
+    {
+      "protocol": "socks4",
+      "address": "196.0.113.10:31651",
+      "latency_ms": 14022
+    },
+    {
+      "protocol": "http",
+      "address": "169.255.77.150:9999",
+      "latency_ms": 14258
+    },
+    {
+      "protocol": "http",
+      "address": "103.153.149.59:8034",
+      "latency_ms": 14409
+    },
+    {
+      "protocol": "http",
+      "address": "202.59.201.175:8080",
+      "latency_ms": 14606
+    },
+    {
+      "protocol": "http",
+      "address": "103.156.15.55:8080",
+      "latency_ms": 14934
+    },
+    {
+      "protocol": "http",
+      "address": "103.171.245.154:1080",
+      "latency_ms": 16341
     }
   ]
 }
